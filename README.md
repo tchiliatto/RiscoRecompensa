@@ -2,6 +2,8 @@
 
 Conversão fiel do livro escaneado *Risco & Recompensa — O Negócio de Crédito ao Consumidor* (David B. Lawrence / Citicorp / Individual Bank, edição brasileira de 1987) para Markdown.
 
+> **Landing page:** [`index.html`](index.html) — capa, downloads dos 4 formatos e sumário linkado. É a página servida na raiz do site.
+
 > **Versão final do livro — 4 formatos:**
 >
 > | Formato | Arquivo | Tamanho |
@@ -121,6 +123,40 @@ PDFs estão fora de ordem nessa faixa. Antes de fazer OCR de qualquer página ac
 | Cap 11/12 transição | 164 | 1 página entre fim do Cap 11 e abertura do Cap 12 |
 
 PDF 59 está rotacionada 180° e contém book p. 198 (continuação da bio do autor). Versão rotacionada salva em `pages/page_059_rot.png` e `pages_small/page_059_rot.png`.
+
+## Como publicar (GitHub Pages)
+
+O repositório já está pronto para servir como site estático no GitHub Pages.
+
+1. **Criar o repositório remoto** (uma única vez). Da raiz do projeto:
+   ```bash
+   gh repo create RiscoRecompensa --public --source=. --remote=origin --push
+   ```
+   Para repo privado, troque `--public` por `--private`. Se preferir clicar, crie em github.com/new e depois:
+   ```bash
+   git remote add origin git@github.com:SEU_USUARIO/RiscoRecompensa.git
+   git push -u origin main
+   ```
+
+2. **Habilitar Pages**: em **Settings → Pages**, escolher **Source: Deploy from a branch**, branch `main`, pasta `/ (root)`. Em ~1 minuto o site estará em `https://SEU_USUARIO.github.io/RiscoRecompensa/`.
+
+3. **Atualizações** futuras: edite os capítulos em `chapters/`, rode `python build_book.py && python build_outputs.py` para regerar os 4 arquivos finais, depois `git commit -am "..." && git push`.
+
+### Domínio personalizado (opcional)
+
+- Crie um arquivo `CNAME` na raiz com seu domínio (ex.: `risco-e-recompensa.exemplo.com`).
+- No DNS aponte um registro `CNAME` para `SEU_USUARIO.github.io`.
+
+### Alternativa: Cloudflare Pages
+
+Se preferir não usar GitHub Pages, conecte o mesmo repo em [pages.cloudflare.com](https://pages.cloudflare.com): build command vazio, output directory `/`. Resultado igual, com CDN global e analytics gratuitos.
+
+### Considerações de direitos
+
+O livro original carrega "Todos os direitos reservados ao Citicorp" (1987). Considere:
+- **Repo privado** se você é o único interessado (Pages em repo privado requer plano pago do GitHub).
+- **Repo público com finalidade de preservação histórica/estudo** — é o que `index.html` declara no rodapé. Inclua um e-mail de contato para takedown.
+- **Limitar acesso** com Cloudflare Access (gratuito até 50 usuários) se for compartilhar internamente.
 
 ## Original em inglês (referência, não usado para preencher lacunas)
 

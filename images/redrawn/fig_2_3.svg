@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 720" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.0; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .header { font-size: 12px; font-weight: 700; fill: #1c2a40; letter-spacing: 0.6px; }
+      .row { font-size: 12px; fill: #1c2a40; }
+      .row-bold { font-size: 12px; fill: #1c2a40; font-weight: 700; }
+      .row-italic { font-size: 12px; fill: #1c2a40; font-style: italic; }
+      .num { font-size: 12px; fill: #1c2a40; text-anchor: end; }
+      .num-bold { font-size: 12px; fill: #1c2a40; text-anchor: end; font-weight: 700; }
+      .div { stroke: #2a3a55; stroke-width: 0.8; }
+      .div-thick { stroke: #2a3a55; stroke-width: 1.2; }
+      .footnote { font-size: 10px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="700" height="720" class="paper"/>
+
+  <text x="660" y="50" text-anchor="end" class="fig-label">Figura 2.3</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="620" height="600" class="frame"/>
+
+  <!-- Header row -->
+  <text x="60" y="100" class="header">RENTABILIDADE DO PRODUTO</text>
+  <text x="430" y="100" class="header" text-anchor="middle">RENDIMENTO ANUAL DA CONTA</text>
+  <text x="430" y="118" class="header" text-anchor="middle">$</text>
+  <text x="585" y="118" class="header" text-anchor="middle">% ANR (1)</text>
+
+  <!-- Header divider -->
+  <line x1="50" y1="128" x2="650" y2="128" class="div-thick"/>
+
+  <!-- Receitas -->
+  <text x="60" y="150" class="row">— receita de juros ou financeira</text>
+  <text x="455" y="150" class="num">216</text>
+  <text x="610" y="150" class="num">18,0</text>
+
+  <text x="60" y="170" class="row">— custo dos fundos (2)</text>
+  <text x="455" y="170" class="num">(156)</text>
+  <text x="610" y="170" class="num">(13,0)</text>
+
+  <text x="60" y="190" class="row">— outras receitas</text>
+  <text x="455" y="190" class="num">48</text>
+  <text x="610" y="190" class="num">4,0</text>
+
+  <line x1="420" y1="200" x2="490" y2="200" class="div"/>
+  <line x1="575" y1="200" x2="640" y2="200" class="div"/>
+
+  <text x="60" y="218" class="row">— receita líquida dos</text>
+  <text x="60" y="234" class="row">  consumidores</text>
+  <text x="455" y="226" class="num">108</text>
+  <text x="610" y="226" class="num">9,0</text>
+
+  <!-- Section: Custos Variáveis -->
+  <text x="60" y="266" class="row-bold">Custos Variáveis</text>
+
+  <text x="60" y="290" class="row">— aquisição</text>
+  <text x="455" y="290" class="num">( 6)</text>
+  <text x="610" y="290" class="num">(0,5)</text>
+
+  <text x="60" y="310" class="row">— processamento</text>
+  <text x="455" y="310" class="num">(18)</text>
+  <text x="610" y="310" class="num">(1,5)</text>
+
+  <text x="60" y="330" class="row">— manutenção</text>
+  <text x="455" y="330" class="num">(12)</text>
+  <text x="610" y="330" class="num">(1,0)</text>
+
+  <text x="60" y="350" class="row">— cobrança</text>
+  <text x="455" y="350" class="num">(30)</text>
+  <text x="610" y="350" class="num">(2,5)</text>
+
+  <line x1="420" y1="360" x2="490" y2="360" class="div"/>
+  <line x1="575" y1="360" x2="640" y2="360" class="div"/>
+
+  <text x="60" y="378" class="row">— despesas totais</text>
+  <text x="455" y="378" class="num">(66)</text>
+  <text x="610" y="378" class="num">(5,5)</text>
+
+  <text x="60" y="400" class="row">— perdas de crédito líquidas</text>
+  <text x="455" y="400" class="num">(12)</text>
+  <text x="610" y="400" class="num">(1,0)</text>
+
+  <text x="60" y="422" class="row">— rateio de despesas variáveis</text>
+  <text x="60" y="438" class="row">  da administração superior</text>
+  <text x="455" y="430" class="num">( 6)</text>
+  <text x="610" y="430" class="num">(0,5)</text>
+
+  <line x1="420" y1="450" x2="490" y2="450" class="div"/>
+  <line x1="575" y1="450" x2="640" y2="450" class="div"/>
+
+  <text x="60" y="470" class="row-bold">contribuição do produto</text>
+  <text x="455" y="470" class="num-bold">24</text>
+  <text x="610" y="470" class="num-bold">2,0</text>
+
+  <text x="60" y="492" class="row">— rateio de despesas fixas</text>
+  <text x="60" y="508" class="row">  da administração superior</text>
+  <text x="455" y="500" class="num">( 6)</text>
+  <text x="610" y="500" class="num">(0,5)</text>
+
+  <line x1="420" y1="520" x2="490" y2="520" class="div"/>
+  <line x1="575" y1="520" x2="640" y2="520" class="div"/>
+
+  <text x="60" y="540" class="row-bold">lucro líquido (antes I.R.)</text>
+  <text x="455" y="540" class="num-bold">18</text>
+  <text x="610" y="540" class="num-bold">1,5 %</text>
+
+  <text x="60" y="562" class="row-bold">lucro do centro de ganhos – PCE</text>
+  <text x="60" y="578" class="row">(depois do I.R.) (3)</text>
+  <text x="455" y="570" class="num-bold">10</text>
+  <text x="610" y="570" class="num-bold">0,8 %</text>
+
+  <!-- Bottom divider -->
+  <line x1="50" y1="595" x2="650" y2="595" class="div-thick"/>
+
+  <!-- Footnotes -->
+  <text x="50" y="616" class="footnote">(1) ANR (Average Net Receivable) — saldo líquido médio a receber; conservamos</text>
+  <text x="50" y="630" class="footnote">    aqui a abreviatura do nome em inglês, por já se constituir jargão do Citicorp.</text>
+  <text x="50" y="648" class="footnote">(2) Líquido do rateio do custo de oportunidade do patrimônio líquido.</text>
+  <text x="50" y="666" class="footnote">(3) O PCE — Profit Central Earnings — outro jargão do Citicorp que citaremos</text>
+  <text x="50" y="680" class="footnote">    sempre daqui por diante, como PCE. (C.A.)</text>
+</svg>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .grid-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .header-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .sub-header { font-size: 10px; fill: #1c2a40; text-anchor: middle; }
+      .row-label { font-size: 12px; fill: #1c2a40; font-weight: 700; }
+      .num { font-size: 11px; fill: #1c2a40; text-anchor: middle; }
+      .circled { font-size: 11px; fill: #b0623a; text-anchor: middle; font-weight: 700; }
+      .footnote { font-size: 10px; fill: #1c2a40; font-style: italic; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="480" class="paper"/>
+
+  <text x="1160" y="48" text-anchor="end" class="fig-label">Figura 8.1</text>
+
+  <rect x="40" y="70" width="1120" height="370" class="frame"/>
+
+  <rect x="40" y="70" width="1120" height="32" class="title-bar"/>
+  <text x="600" y="91" text-anchor="middle" class="title-text">ANÁLISE DO "FLUXO LÍQUIDO" DA INADIMPLÊNCIA</text>
+
+  <!-- Columns: 7 data columns + month
+       Widths: 80, 130, 140, 140, 140, 140, 140, 140 = 1050. Starts: 40, 120, 250, 390, 530, 670, 810, 950 -->
+
+  <!-- Header row 1 (group titles) -->
+  <text x="80" y="130" class="header-text">MÊS</text>
+  <text x="180" y="125" class="header-text">TOTAL</text>
+  <text x="180" y="138" class="header-text">DE CONTAS</text>
+  <text x="320" y="125" class="header-text">EM DIA</text>
+  <text x="320" y="138" class="sub-header">% Contas</text>
+  <text x="460" y="125" class="header-text">1–29 DAM</text>
+  <text x="460" y="138" class="sub-header">% Contas</text>
+  <text x="600" y="125" class="header-text">30–59 DAM</text>
+  <text x="600" y="138" class="sub-header">% Contas</text>
+  <text x="740" y="125" class="header-text">60–89 DAM</text>
+  <text x="740" y="138" class="sub-header">% Contas</text>
+  <text x="880" y="125" class="header-text">90–119 DAM</text>
+  <text x="880" y="138" class="sub-header">% Contas</text>
+  <text x="1020" y="125" class="header-text">PERDAS</text>
+  <text x="1020" y="138" class="sub-header">% Contas</text>
+
+  <!-- Column dividers -->
+  <g class="grid-line">
+    <line x1="120" y1="102" x2="120" y2="395"/>
+    <line x1="250" y1="102" x2="250" y2="395"/>
+    <line x1="390" y1="102" x2="390" y2="395"/>
+    <line x1="530" y1="102" x2="530" y2="395"/>
+    <line x1="670" y1="102" x2="670" y2="395"/>
+    <line x1="810" y1="102" x2="810" y2="395"/>
+    <line x1="950" y1="102" x2="950" y2="395"/>
+  </g>
+
+  <!-- Row dividers -->
+  <g class="grid-line">
+    <line x1="40" y1="148" x2="1160" y2="148"/>
+    <line x1="40" y1="190" x2="1160" y2="190"/>
+    <line x1="40" y1="225" x2="1160" y2="225"/>
+    <line x1="40" y1="260" x2="1160" y2="260"/>
+    <line x1="40" y1="295" x2="1160" y2="295"/>
+    <line x1="40" y1="330" x2="1160" y2="330"/>
+    <line x1="40" y1="365" x2="1160" y2="365"/>
+    <line x1="40" y1="395" x2="1160" y2="395"/>
+  </g>
+
+  <!-- Row data: Jan, Fev, Mar, Abr, Mai, Jun.
+       Each row spans 35px starting at y=170.
+       Each cell shows one larger number on top and a smaller one below ("net flow") -->
+
+  <!-- Helper: row y-base array: 175, 215, 250, 285, 320, 355 -->
+
+  <!-- JAN -->
+  <text x="60" y="180" class="row-label">Jan</text>
+  <text x="180" y="180" class="num">750,2</text>
+  <text x="320" y="173" class="num">74,6</text>
+  <text x="320" y="186" class="circled">(516,5)</text>
+  <text x="460" y="173" class="num">32,5</text>
+  <text x="460" y="186" class="num">161,7</text>
+  <text x="600" y="173" class="num">31,1</text>
+  <text x="600" y="186" class="num">39,9</text>
+  <text x="740" y="173" class="num">35,2</text>
+  <text x="740" y="186" class="num">12,1</text>
+  <text x="880" y="173" class="num">69,7</text>
+  <text x="880" y="186" class="num">8,5</text>
+  <text x="1020" y="173" class="num">89,4</text>
+  <text x="1020" y="186" class="num">8,1</text>
+
+  <!-- FEV -->
+  <text x="60" y="215" class="row-label">Fev</text>
+  <text x="180" y="215" class="num">767,5</text>
+  <text x="320" y="208" class="num">75,8</text>
+  <text x="320" y="221" class="num">569,9</text>
+  <text x="460" y="208" class="num">27,2</text>
+  <text x="460" y="221" class="circled">(140,8)</text>
+  <text x="600" y="208" class="num">25,1</text>
+  <text x="600" y="221" class="num">40,6</text>
+  <text x="740" y="208" class="num">32,5</text>
+  <text x="740" y="221" class="num">12,9</text>
+  <text x="880" y="208" class="num">66,1</text>
+  <text x="880" y="221" class="num">8,0</text>
+  <text x="1020" y="208" class="num">85,2</text>
+  <text x="1020" y="221" class="num">7,2</text>
+
+  <!-- MAR -->
+  <text x="60" y="250" class="row-label">Mar</text>
+  <text x="180" y="250" class="num">798,5</text>
+  <text x="320" y="243" class="num">75,6</text>
+  <text x="320" y="256" class="num">575,8</text>
+  <text x="460" y="243" class="num">25,4</text>
+  <text x="460" y="256" class="num">144,7</text>
+  <text x="600" y="243" class="num">25,9</text>
+  <text x="600" y="256" class="circled">(36,3)</text>
+  <text x="740" y="243" class="num">31,7</text>
+  <text x="740" y="256" class="num">12,8</text>
+  <text x="880" y="243" class="num">63,2</text>
+  <text x="880" y="256" class="num">7,5</text>
+  <text x="1020" y="243" class="num">86,0</text>
+  <text x="1020" y="256" class="num">6,7</text>
+
+  <!-- ABR -->
+  <text x="60" y="285" class="row-label">Abr</text>
+  <text x="180" y="285" class="num">805,1</text>
+  <text x="320" y="278" class="num">75,6</text>
+  <text x="320" y="291" class="num">580,5</text>
+  <text x="460" y="278" class="num">27,2</text>
+  <text x="460" y="291" class="num">156,7</text>
+  <text x="600" y="278" class="num">26,6</text>
+  <text x="600" y="291" class="num">36,5</text>
+  <text x="740" y="278" class="num">31,7</text>
+  <text x="740" y="291" class="circled">(11,7)</text>
+  <text x="880" y="278" class="num">61,7</text>
+  <text x="880" y="291" class="num">7,9</text>
+  <text x="1020" y="278" class="num">79,2</text>
+  <text x="1020" y="291" class="num">6,5</text>
+
+  <!-- MAI -->
+  <text x="60" y="320" class="row-label">Mai</text>
+  <text x="180" y="320" class="num">851,2</text>
+  <text x="320" y="313" class="num">75,5</text>
+  <text x="320" y="326" class="num">656,5</text>
+  <text x="460" y="313" class="num">27,3</text>
+  <text x="460" y="326" class="num">158,6</text>
+  <text x="600" y="313" class="num">25,9</text>
+  <text x="600" y="326" class="num">37,5</text>
+  <text x="740" y="313" class="num">29,6</text>
+  <text x="740" y="326" class="num">11,4</text>
+  <text x="880" y="313" class="num">61,7</text>
+  <text x="880" y="326" class="circled">(7,1)</text>
+  <text x="1020" y="313" class="num">78,2</text>
+  <text x="1020" y="326" class="num">6,2</text>
+
+  <!-- JUN -->
+  <text x="60" y="355" class="row-label">Jun</text>
+  <text x="180" y="355" class="num">851,8</text>
+  <text x="320" y="348" class="num">75,6</text>
+  <text x="320" y="361" class="num">628,8</text>
+  <text x="460" y="348" class="num">26,2</text>
+  <text x="460" y="361" class="num">158,1</text>
+  <text x="600" y="348" class="num">25,1</text>
+  <text x="600" y="361" class="num">36,7</text>
+  <text x="740" y="348" class="num">27,7</text>
+  <text x="740" y="361" class="num">10,4</text>
+  <text x="880" y="348" class="num">60,5</text>
+  <text x="880" y="361" class="num">6,9</text>
+  <text x="1020" y="348" class="num">80,4</text>
+  <text x="1020" y="361" class="circled">(5,7)</text>
+
+  <!-- Footnote -->
+  <text x="50" y="420" class="footnote">Os números entre parênteses indicam o "fluxo líquido" rastreado entre os estágios de inadimplência ao longo dos meses.</text>
+</svg>

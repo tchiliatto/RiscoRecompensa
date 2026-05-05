@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .curve { stroke: #2f5fa6; stroke-width: 1.6; fill: none; opacity: 0.85; }
+      .normal-dot { fill: #c5b790; }
+      .badge { fill: #ecead8; stroke: #2a3a55; stroke-width: 0.6; }
+      .badge-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; font-weight: 700; font-style: italic; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 8.4</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <rect x="70" y="70" width="580" height="28" class="title-bar"/>
+  <text x="360" y="89" text-anchor="middle" class="title-text">EFEITO DE ONDA: DIVERSAS SAFRAS</text>
+
+  <text x="78" y="135" class="axis-label">% do</text>
+  <text x="78" y="148" class="axis-label">Normal</text>
+
+  <g class="grid">
+    <line x1="120" y1="130" x2="640" y2="130"/>
+    <line x1="120" y1="166" x2="640" y2="166"/>
+    <line x1="120" y1="202" x2="640" y2="202"/>
+    <line x1="120" y1="239" x2="640" y2="239"/>
+    <line x1="120" y1="275" x2="640" y2="275"/>
+    <line x1="120" y1="311" x2="640" y2="311"/>
+    <line x1="120" y1="348" x2="640" y2="348"/>
+    <line x1="120" y1="384" x2="640" y2="384"/>
+    <line x1="120" y1="420" x2="640" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="116" y="134">200</text>
+    <text x="116" y="170">175</text>
+    <text x="116" y="206">150</text>
+    <text x="116" y="243">125</text>
+    <text x="116" y="279">100</text>
+    <text x="116" y="315">75</text>
+    <text x="116" y="352">50</text>
+    <text x="116" y="388">25</text>
+    <text x="116" y="424">0</text>
+  </g>
+
+  <line x1="120" y1="420" x2="640" y2="420" class="axis"/>
+
+  <!-- X axis 1 to 10. width 520, step 52 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="120" y="438">1</text>
+    <text x="172" y="438">2</text>
+    <text x="224" y="438">3</text>
+    <text x="276" y="438">4</text>
+    <text x="328" y="438">5</text>
+    <text x="380" y="438">6</text>
+    <text x="432" y="438">7</text>
+    <text x="484" y="438">8</text>
+    <text x="536" y="438">9</text>
+    <text x="588" y="438">10</text>
+    <text x="640" y="438">ou +</text>
+  </g>
+  <text x="380" y="458" text-anchor="middle" class="axis-label">Ano</text>
+
+  <!-- Normal reference line at 100 -->
+  <g class="normal-dot">
+    <circle cx="120" cy="275" r="2.5"/>
+    <circle cx="160" cy="275" r="2.5"/>
+    <circle cx="200" cy="275" r="2.5"/>
+    <circle cx="240" cy="275" r="2.5"/>
+    <circle cx="280" cy="275" r="2.5"/>
+    <circle cx="320" cy="275" r="2.5"/>
+    <circle cx="360" cy="275" r="2.5"/>
+    <circle cx="400" cy="275" r="2.5"/>
+    <circle cx="440" cy="275" r="2.5"/>
+    <circle cx="480" cy="275" r="2.5"/>
+    <circle cx="520" cy="275" r="2.5"/>
+    <circle cx="560" cy="275" r="2.5"/>
+    <circle cx="600" cy="275" r="2.5"/>
+    <circle cx="640" cy="275" r="2.5"/>
+  </g>
+
+  <!-- Wave 1: peak at year 3 -->
+  <path d="M 120,348 Q 150,340 172,300 Q 195,225 224,166 Q 260,210 276,250 Q 310,275 328,275 L 640,275" class="curve"/>
+  <!-- Wave 2: shifted by ~1 year -->
+  <path d="M 172,348 Q 200,340 224,300 Q 245,225 276,166 Q 310,210 328,250 Q 360,275 380,275 L 640,275" class="curve"/>
+  <!-- Wave 3 -->
+  <path d="M 224,348 Q 250,340 276,300 Q 300,225 328,166 Q 360,210 380,250 Q 410,275 432,275 L 640,275" class="curve"/>
+  <!-- Wave 4 -->
+  <path d="M 276,348 Q 305,340 328,300 Q 350,225 380,166 Q 410,210 432,250 Q 460,275 484,275 L 640,275" class="curve"/>
+  <!-- Wave 5 -->
+  <path d="M 328,348 Q 355,340 380,300 Q 405,225 432,166 Q 460,210 484,250 Q 510,275 536,275 L 640,275" class="curve"/>
+  <!-- Wave 6 -->
+  <path d="M 380,348 Q 408,340 432,300 Q 455,225 484,166 Q 510,210 536,250 Q 560,275 588,275 L 640,275" class="curve"/>
+
+  <!-- "n=4" badge near peak of last wave -->
+  <rect x="510" y="160" width="40" height="20" rx="3" class="badge"/>
+  <text x="530" y="175" class="badge-text">n=4</text>
+</svg>

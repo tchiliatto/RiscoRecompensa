@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .dot { fill: #2f5fa6; }
+      .cutoff-line { stroke: #2a3a55; stroke-width: 1.4; }
+      .cutoff-label { font-size: 10px; font-weight: 700; fill: #1c2a40; letter-spacing: 0.5px; }
+      .annotation { font-size: 12px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 5.3</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <rect x="70" y="70" width="580" height="28" class="title-bar"/>
+  <text x="360" y="89" text-anchor="middle" class="title-text">ACOMPANHAMENTO DO DESEMPENHO DOS MAUS CRÉDITOS</text>
+
+  <!-- Y label -->
+  <text x="78" y="135" class="axis-label">% de</text>
+  <text x="78" y="148" class="axis-label">Maus</text>
+
+  <!-- Y range 0-200 -->
+  <g class="grid">
+    <line x1="120" y1="130" x2="640" y2="130"/>
+    <line x1="120" y1="187" x2="640" y2="187"/>
+    <line x1="120" y1="245" x2="640" y2="245"/>
+    <line x1="120" y1="302" x2="640" y2="302"/>
+    <line x1="120" y1="360" x2="640" y2="360"/>
+    <line x1="120" y1="420" x2="640" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="116" y="134">200</text>
+    <text x="116" y="191">160</text>
+    <text x="116" y="249">120</text>
+    <text x="116" y="306">80</text>
+    <text x="116" y="364">40</text>
+    <text x="116" y="424">0</text>
+  </g>
+
+  <line x1="120" y1="420" x2="640" y2="420" class="axis"/>
+
+  <!-- X axis 60-200, ticks every 20. Width 520. Step 74 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="120" y="438">60</text>
+    <text x="194" y="438">80</text>
+    <text x="269" y="438">100</text>
+    <text x="343" y="438">120</text>
+    <text x="417" y="438">140</text>
+    <text x="491" y="438">160</text>
+    <text x="566" y="438">180</text>
+    <text x="640" y="438">200</text>
+  </g>
+
+  <text x="380" y="458" text-anchor="middle" class="axis-label">"Score" de crédito</text>
+
+  <!-- Decreasing curve. Score 60 -> very high (~190%), Score 200 -> ~0% -->
+  <!-- Approx: at score=100 -> 60%; tail flat after 130 around 50% then drops -->
+  <g class="dot">
+    <circle cx="120" cy="135" r="3"/>
+    <circle cx="135" cy="148" r="3"/>
+    <circle cx="150" cy="165" r="3"/>
+    <circle cx="165" cy="185" r="3"/>
+    <circle cx="180" cy="207" r="3"/>
+    <circle cx="195" cy="232" r="3"/>
+    <circle cx="210" cy="258" r="3"/>
+    <circle cx="225" cy="282" r="3"/>
+    <circle cx="240" cy="300" r="3"/>
+    <circle cx="255" cy="312" r="3"/>
+    <circle cx="270" cy="318" r="3"/>
+    <circle cx="285" cy="320" r="3"/>
+    <circle cx="300" cy="318" r="3"/>
+    <circle cx="315" cy="313" r="3"/>
+    <circle cx="330" cy="310" r="3"/>
+    <circle cx="345" cy="312" r="3"/>
+    <circle cx="360" cy="316" r="3"/>
+    <circle cx="375" cy="320" r="3"/>
+    <circle cx="390" cy="324" r="3"/>
+    <circle cx="405" cy="328" r="3"/>
+    <circle cx="420" cy="335" r="3"/>
+    <circle cx="435" cy="345" r="3"/>
+    <circle cx="450" cy="357" r="3"/>
+    <circle cx="465" cy="370" r="3"/>
+    <circle cx="480" cy="380" r="3"/>
+    <circle cx="495" cy="388" r="3"/>
+    <circle cx="510" cy="396" r="3"/>
+    <circle cx="525" cy="402" r="3"/>
+    <circle cx="540" cy="408" r="3"/>
+    <circle cx="555" cy="414" r="3"/>
+    <circle cx="570" cy="418" r="3"/>
+    <circle cx="585" cy="420" r="3"/>
+    <circle cx="600" cy="421" r="3"/>
+    <circle cx="615" cy="421" r="3"/>
+    <circle cx="630" cy="421" r="3"/>
+  </g>
+
+  <!-- Cutoff at score=100 (x=269) -->
+  <line x1="269" y1="118" x2="269" y2="420" class="cutoff-line"/>
+  <rect x="228" y="115" width="84" height="14" fill="#ecead8" stroke="#2a3a55" stroke-width="0.6"/>
+  <text x="270" y="125" text-anchor="middle" class="cutoff-label">PONTO DE</text>
+  <text x="270" y="139" text-anchor="middle" class="cutoff-label">CORTE</text>
+
+  <!-- Annotations -->
+  <text x="430" y="180" class="annotation">Produto: 2ª hipoteca</text>
+  <text x="430" y="210" class="annotation">Safra: out-dez. 1982</text>
+  <text x="430" y="240" class="annotation">Análise em 30 set. 1983</text>
+</svg>

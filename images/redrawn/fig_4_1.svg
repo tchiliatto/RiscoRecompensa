@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.0; }
+      .header-bar { fill: #2a3a55; }
+      .header-text { fill: #ecead8; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+      .row-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .col-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .cell-bold { font-size: 12px; fill: #1c2a40; font-weight: 700; }
+      .cell { font-size: 11px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="800" height="360" class="paper"/>
+
+  <!-- Outer frame -->
+  <rect x="40" y="40" width="720" height="290" class="frame"/>
+
+  <!-- Header bar -->
+  <rect x="40" y="40" width="720" height="30" class="header-bar"/>
+
+  <!-- 2 columns: 220 | 500 -->
+  <text x="60" y="60" class="header-text">REVISTA</text>
+  <text x="280" y="60" class="header-text">PERFIL CADASTRAL</text>
+
+  <!-- Vertical column line -->
+  <line x1="260" y1="40" x2="260" y2="330" class="col-line"/>
+
+  <!-- Row dividers -->
+  <line x1="40" y1="70" x2="760" y2="70" class="row-line"/>
+  <line x1="40" y1="180" x2="760" y2="180" class="row-line"/>
+
+  <!-- Row 1 -->
+  <text x="60" y="100" class="cell-bold">periódico</text>
+  <text x="60" y="116" class="cell-bold">nacional</text>
+
+  <text x="280" y="95" class="cell">— 100% profissionais; renda média anual de US$ 54 mil;</text>
+  <text x="280" y="115" class="cell">— 93% com diploma</text>
+  <text x="280" y="131" class="cell">    universitário; 60% pertencentes a altos níveis de</text>
+  <text x="280" y="147" class="cell">    gerência.</text>
+
+  <!-- Row 2 -->
+  <text x="60" y="210" class="cell-bold">periódico de</text>
+  <text x="60" y="226" class="cell-bold">metrópole</text>
+  <text x="60" y="242" class="cell-bold">grande</text>
+
+  <text x="280" y="205" class="cell">— 33% profissionais; renda média</text>
+  <text x="280" y="221" class="cell">    anual de US$ 24 mil;</text>
+  <text x="280" y="241" class="cell">— 87% freqüentaram a Universidade;</text>
+  <text x="280" y="257" class="cell">    menos de 30% são proprietários de</text>
+  <text x="280" y="273" class="cell">    automóveis.</text>
+</svg>

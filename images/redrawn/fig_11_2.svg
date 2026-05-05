@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .panel-title { font-style: italic; font-size: 14px; fill: #1c2a40; text-anchor: middle; font-weight: 700; letter-spacing: 1px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .total-line { stroke: #2f5fa6; stroke-width: 2; fill: none; }
+      .scor { stroke: #b0623a; stroke-width: 1.6; fill: none; }
+      .mala1 { stroke: #2f5fa6; stroke-width: 1.6; fill: none; stroke-dasharray: 5,3; }
+      .mala2 { stroke: #2f5fa6; stroke-width: 1.6; fill: none; }
+      .base { stroke: #c5b790; stroke-width: 1.6; fill: none; }
+      .label-line { font-style: italic; font-size: 11px; fill: #1c2a40; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="540" class="paper"/>
+
+  <text x="1160" y="48" text-anchor="end" class="fig-label">Figura 11.2</text>
+
+  <rect x="40" y="70" width="1120" height="430" class="frame"/>
+
+  <text x="320" y="100" class="panel-title">PORTFÓLIO TOTAL</text>
+  <text x="880" y="100" class="panel-title">SUBPORTFÓLIO</text>
+
+  <!-- Vertical separator -->
+  <line x1="600" y1="120" x2="600" y2="480" stroke="#2a3a55" stroke-width="0.8"/>
+
+  <!-- LEFT PANEL: Inadimplência 1-7 over bimestres SNJMMJSN
+       Plot area: x=120 to 580, y=140 to 440. Y span 1-7 (300 px / 6 = 50 per unit) -->
+  <text x="50" y="150" class="axis-label">Inadimplência</text>
+
+  <g class="grid">
+    <line x1="120" y1="140" x2="580" y2="140"/>
+    <line x1="120" y1="190" x2="580" y2="190"/>
+    <line x1="120" y1="240" x2="580" y2="240"/>
+    <line x1="120" y1="290" x2="580" y2="290"/>
+    <line x1="120" y1="340" x2="580" y2="340"/>
+    <line x1="120" y1="390" x2="580" y2="390"/>
+    <line x1="120" y1="440" x2="580" y2="440"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="116" y="144">7</text>
+    <text x="116" y="194">6</text>
+    <text x="116" y="244">5</text>
+    <text x="116" y="294">4</text>
+    <text x="116" y="344">3</text>
+    <text x="116" y="394">2</text>
+    <text x="116" y="444">1</text>
+  </g>
+
+  <line x1="120" y1="440" x2="580" y2="440" class="axis"/>
+
+  <!-- X axis: 8 bimestres S N J M M J S N. Width 460 / 7 = 65.7 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="120" y="458">S</text>
+    <text x="186" y="458">N</text>
+    <text x="252" y="458">J</text>
+    <text x="318" y="458">M</text>
+    <text x="383" y="458">M</text>
+    <text x="449" y="458">J</text>
+    <text x="515" y="458">S</text>
+    <text x="580" y="458">N</text>
+  </g>
+  <text x="350" y="478" text-anchor="middle" class="axis-label">Bimestres</text>
+
+  <!-- Total line: gradually rising from 4 to 5 -->
+  <path d="M 120,290 L 186,310 L 252,300 L 318,295 L 383,275 L 449,260 L 515,250 L 580,240" class="total-line"/>
+
+  <!-- RIGHT PANEL: Same axes, multiple curves -->
+  <text x="640" y="150" class="axis-label">Inadimplência</text>
+
+  <g class="grid">
+    <line x1="700" y1="140" x2="1140" y2="140"/>
+    <line x1="700" y1="190" x2="1140" y2="190"/>
+    <line x1="700" y1="240" x2="1140" y2="240"/>
+    <line x1="700" y1="290" x2="1140" y2="290"/>
+    <line x1="700" y1="340" x2="1140" y2="340"/>
+    <line x1="700" y1="390" x2="1140" y2="390"/>
+    <line x1="700" y1="440" x2="1140" y2="440"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="696" y="144">7</text>
+    <text x="696" y="194">6</text>
+    <text x="696" y="244">5</text>
+    <text x="696" y="294">4</text>
+    <text x="696" y="344">3</text>
+    <text x="696" y="394">2</text>
+    <text x="696" y="444">1</text>
+  </g>
+
+  <line x1="700" y1="440" x2="1140" y2="440" class="axis"/>
+
+  <g class="tick-text" text-anchor="middle">
+    <text x="700" y="458">S</text>
+    <text x="763" y="458">N</text>
+    <text x="826" y="458">J</text>
+    <text x="889" y="458">M</text>
+    <text x="952" y="458">M</text>
+    <text x="1015" y="458">J</text>
+    <text x="1077" y="458">S</text>
+    <text x="1140" y="458">N</text>
+  </g>
+  <text x="920" y="478" text-anchor="middle" class="axis-label">Bimestres</text>
+
+  <!-- Curves on right panel:
+       Proponentes Scorados: rising sharply 4→6+
+       Mala Direta (older): rose, peaked, declining
+       Mala Direta (newer): rising
+       Base do negócio: stable around 2 -->
+
+  <!-- Proponentes Scorados (orange) - rising -->
+  <path d="M 700,290 L 763,290 L 826,275 L 889,260 L 952,230 L 1015,180 L 1077,160 L 1140,150" class="scor"/>
+
+  <!-- Mala Direta 1 (older, dashed) - peaked, declining -->
+  <path d="M 700,250 L 763,200 L 826,180 L 889,210 L 952,260 L 1015,300 L 1077,330 L 1140,360" class="mala1"/>
+
+  <!-- Mala Direta 2 (newer, solid) - rising still -->
+  <path d="M 700,400 L 763,395 L 826,375 L 889,350 L 952,310 L 1015,275 L 1077,240 L 1140,210" class="mala2"/>
+
+  <!-- Base do negócio - flat -->
+  <path d="M 700,400 L 763,402 L 826,400 L 889,398 L 952,400 L 1015,400 L 1077,402 L 1140,400" class="base"/>
+
+  <!-- Curve labels -->
+  <text x="1080" y="180" class="label-line">Proponentes Scorados</text>
+  <text x="900" y="200" class="label-line">Mala Direta</text>
+  <text x="1080" y="225" class="label-line">Mala Direta</text>
+  <text x="1080" y="395" class="label-line">Base do negócio</text>
+</svg>

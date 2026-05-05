@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .dot-a { fill: #c5b790; }
+      .dot-b { fill: #2f5fa6; }
+      .label-a { font-size: 13px; fill: #1c2a40; font-weight: 700; }
+      .label-b { font-size: 13px; fill: #1c2a40; font-weight: 700; }
+      .label-curve { font-style: italic; font-size: 12px; fill: #1c2a40; }
+      .cutoff-line { stroke: #2a3a55; stroke-width: 1.4; }
+      .cutoff-label { font-size: 10px; font-weight: 700; fill: #1c2a40; letter-spacing: 0.5px; }
+      .shade { fill: #b0623a; opacity: 0.45; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 5.1</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <rect x="70" y="70" width="580" height="28" class="title-bar"/>
+  <text x="360" y="89" text-anchor="middle" class="title-text">DISTRIBUIÇÃO DOS RISCOS</text>
+
+  <!-- Y label -->
+  <text x="78" y="135" class="axis-label">% de</text>
+  <text x="78" y="148" class="axis-label">Proponentes</text>
+
+  <!-- Gridlines: y axis 0..30, height 290px (top=130, bottom=420) -->
+  <g class="grid">
+    <line x1="86" y1="130" x2="640" y2="130"/>
+    <line x1="86" y1="178" x2="640" y2="178"/>
+    <line x1="86" y1="227" x2="640" y2="227"/>
+    <line x1="86" y1="275" x2="640" y2="275"/>
+    <line x1="86" y1="324" x2="640" y2="324"/>
+    <line x1="86" y1="372" x2="640" y2="372"/>
+    <line x1="86" y1="420" x2="640" y2="420"/>
+  </g>
+
+  <!-- Y tick labels -->
+  <g class="tick-text" text-anchor="end">
+    <text x="82" y="134">30</text>
+    <text x="82" y="182">25</text>
+    <text x="82" y="231">20</text>
+    <text x="82" y="279">15</text>
+    <text x="82" y="328">10</text>
+    <text x="82" y="376">5</text>
+    <text x="82" y="424">0</text>
+  </g>
+
+  <!-- X axis -->
+  <line x1="86" y1="420" x2="640" y2="420" class="axis"/>
+
+  <!-- X tick labels (0,10,...,100). x = 86 + (val/100)*554 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="86" y="438">0</text>
+    <text x="142" y="438">10</text>
+    <text x="197" y="438">20</text>
+    <text x="252" y="438">30</text>
+    <text x="308" y="438">40</text>
+    <text x="363" y="438">50</text>
+    <text x="418" y="438">60</text>
+    <text x="474" y="438">70</text>
+    <text x="529" y="438">80</text>
+    <text x="585" y="438">90</text>
+    <text x="640" y="438">100</text>
+  </g>
+
+  <text x="360" y="455" text-anchor="middle" class="axis-label">"Scores" de Crédito</text>
+
+  <!-- Shaded area between cutoff (x=331, score=45) and right tail of curve A -->
+  <path d="M 331,420 L 380,418 L 360,415 L 331,400 Z" class="shade"/>
+
+  <!-- Curve A (mean=30, sigma=8) - peak at x=86+30*5.54=252, top y at peak 25% = 178 -->
+  <g class="dot-a">
+    <circle cx="115" cy="410" r="3"/>
+    <circle cx="135" cy="395" r="3"/>
+    <circle cx="155" cy="375" r="3"/>
+    <circle cx="175" cy="345" r="3"/>
+    <circle cx="195" cy="305" r="3"/>
+    <circle cx="215" cy="255" r="3"/>
+    <circle cx="235" cy="210" r="3"/>
+    <circle cx="252" cy="178" r="3"/>
+    <circle cx="270" cy="200" r="3"/>
+    <circle cx="290" cy="240" r="3"/>
+    <circle cx="310" cy="290" r="3"/>
+    <circle cx="330" cy="345" r="3"/>
+    <circle cx="350" cy="385" r="3"/>
+    <circle cx="370" cy="405" r="3"/>
+    <circle cx="390" cy="415" r="3"/>
+  </g>
+
+  <!-- Curve B (mean=70, sigma=8). x=86+70*5.54=474 -->
+  <g class="dot-b">
+    <circle cx="335" cy="415" r="3"/>
+    <circle cx="355" cy="408" r="3"/>
+    <circle cx="375" cy="395" r="3"/>
+    <circle cx="395" cy="375" r="3"/>
+    <circle cx="415" cy="345" r="3"/>
+    <circle cx="435" cy="300" r="3"/>
+    <circle cx="455" cy="245" r="3"/>
+    <circle cx="474" cy="178" r="3"/>
+    <circle cx="492" cy="210" r="3"/>
+    <circle cx="512" cy="255" r="3"/>
+    <circle cx="532" cy="305" r="3"/>
+    <circle cx="552" cy="350" r="3"/>
+    <circle cx="572" cy="385" r="3"/>
+    <circle cx="592" cy="405" r="3"/>
+    <circle cx="612" cy="415" r="3"/>
+  </g>
+
+  <!-- Curve labels -->
+  <text x="252" y="160" text-anchor="middle" class="label-a">A</text>
+  <text x="474" y="160" text-anchor="middle" class="label-b">B</text>
+
+  <text x="220" y="340" class="label-curve">Maus</text>
+  <text x="220" y="354" class="label-curve">Riscos</text>
+
+  <text x="500" y="340" class="label-curve">Bons</text>
+  <text x="500" y="354" class="label-curve">Riscos</text>
+
+  <!-- Cutoff line at score=45 -->
+  <line x1="331" y1="118" x2="331" y2="420" class="cutoff-line"/>
+  <rect x="290" y="115" width="84" height="14" fill="#ecead8" stroke="#2a3a55" stroke-width="0.6"/>
+  <text x="332" y="125" text-anchor="middle" class="cutoff-label">PONTO DE</text>
+  <text x="332" y="139" text-anchor="middle" class="cutoff-label">CORTE</text>
+</svg>

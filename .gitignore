@@ -1,0 +1,21 @@
+# Build / OCR working files (not part of the published book)
+temp_*.png
+temp_*.jpg
+pages/
+pages_small/
+temp_bot_small/
+work/
+review/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

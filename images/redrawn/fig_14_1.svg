@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .recession { fill: #c5b790; opacity: 0.55; }
+      .dot { fill: #2f5fa6; }
+      .footnote { font-size: 10px; fill: #1c2a40; font-style: italic; }
+    </style>
+  </defs>
+
+  <rect width="900" height="500" class="paper"/>
+
+  <text x="860" y="48" text-anchor="end" class="fig-label">Figura 14.1</text>
+
+  <rect x="40" y="70" width="820" height="380" class="frame"/>
+
+  <rect x="40" y="70" width="820" height="40" class="title-bar"/>
+  <text x="450" y="89" text-anchor="middle" class="title-text">PORCENTAGEM DE CRÉDITOS A PRESTAÇÃO PARA</text>
+  <text x="450" y="103" text-anchor="middle" class="title-text">CONSUMIDORES ATRASADOS 30 DIAS OU MAIS</text>
+
+  <!-- Y axis 0-3, height 280 (140-420), step 0.5 -->
+  <g class="grid">
+    <line x1="100" y1="140" x2="840" y2="140"/>
+    <line x1="100" y1="187" x2="840" y2="187"/>
+    <line x1="100" y1="233" x2="840" y2="233"/>
+    <line x1="100" y1="280" x2="840" y2="280"/>
+    <line x1="100" y1="327" x2="840" y2="327"/>
+    <line x1="100" y1="373" x2="840" y2="373"/>
+    <line x1="100" y1="420" x2="840" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="96" y="144">3,0</text>
+    <text x="96" y="191">2,5</text>
+    <text x="96" y="237">2,0</text>
+    <text x="96" y="284">1,5</text>
+    <text x="96" y="331">1,0</text>
+    <text x="96" y="377">0,5</text>
+    <text x="96" y="424">0</text>
+  </g>
+
+  <line x1="100" y1="420" x2="840" y2="420" class="axis"/>
+
+  <!-- X axis 1959 to 1983 (25 years). width 740. step 30.83.
+       Years labeled every 2 years -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="100" y="438">'59</text>
+    <text x="161" y="438">'61</text>
+    <text x="223" y="438">'63</text>
+    <text x="285" y="438">'65</text>
+    <text x="347" y="438">'67</text>
+    <text x="408" y="438">'69</text>
+    <text x="470" y="438">'71</text>
+    <text x="532" y="438">'73</text>
+    <text x="593" y="438">'75</text>
+    <text x="655" y="438">'77</text>
+    <text x="717" y="438">'79</text>
+    <text x="779" y="438">'81</text>
+    <text x="840" y="438">'83</text>
+  </g>
+
+  <!-- Recession bands (US recessions: 60-61, 70, 73-75, 80, 81-82) -->
+  <!-- Year-to-x mapping: x = 100 + (year-1959)*30.83 -->
+  <!-- 60-61: x=131-192 -->
+  <rect x="131" y="140" width="61" height="280" class="recession"/>
+  <!-- 70: x=439-470 -->
+  <rect x="439" y="140" width="31" height="280" class="recession"/>
+  <!-- 73-75: x=532-593 -->
+  <rect x="532" y="140" width="61" height="280" class="recession"/>
+  <!-- 80: x=748-779 -->
+  <rect x="748" y="140" width="31" height="280" class="recession"/>
+  <!-- 81-82: x=779-810 -->
+  <rect x="779" y="140" width="31" height="280" class="recession"/>
+
+  <!-- Data points (approx, monthly/quarterly):
+       In '59 ~1.0; rises through '60-61 to ~1.4; falls to '63 ~0.9; stable until '70 ~1.2;
+       up '70 to 1.5; '73 to 1.7; '74-75 peak ~2.0;
+       falls to '77 ~1.4; rises to '79-80 ~2.0;
+       During '80 (recession) ~2.0 (briefly drops);
+       '81 ~1.7; '82 ~1.5 (recession but stable/declining);
+       '83 ~1.2 -->
+
+  <g class="dot">
+    <circle cx="100" cy="346" r="3"/>
+    <circle cx="115" cy="345" r="3"/>
+    <circle cx="131" cy="335" r="3"/>
+    <circle cx="146" cy="320" r="3"/>
+    <circle cx="161" cy="313" r="3"/>
+    <circle cx="177" cy="318" r="3"/>
+    <circle cx="192" cy="328" r="3"/>
+    <circle cx="208" cy="340" r="3"/>
+    <circle cx="223" cy="350" r="3"/>
+    <circle cx="239" cy="355" r="3"/>
+    <circle cx="254" cy="350" r="3"/>
+    <circle cx="270" cy="346" r="3"/>
+    <circle cx="285" cy="342" r="3"/>
+    <circle cx="301" cy="340" r="3"/>
+    <circle cx="316" cy="338" r="3"/>
+    <circle cx="332" cy="336" r="3"/>
+    <circle cx="347" cy="333" r="3"/>
+    <circle cx="362" cy="328" r="3"/>
+    <circle cx="378" cy="322" r="3"/>
+    <circle cx="393" cy="318" r="3"/>
+    <circle cx="408" cy="312" r="3"/>
+    <circle cx="424" cy="305" r="3"/>
+    <circle cx="439" cy="298" r="3"/>
+    <circle cx="455" cy="290" r="3"/>
+    <circle cx="470" cy="288" r="3"/>
+    <circle cx="486" cy="285" r="3"/>
+    <circle cx="501" cy="278" r="3"/>
+    <circle cx="517" cy="265" r="3"/>
+    <circle cx="532" cy="252" r="3"/>
+    <circle cx="548" cy="244" r="3"/>
+    <circle cx="563" cy="235" r="3"/>
+    <circle cx="578" cy="232" r="3"/>
+    <circle cx="593" cy="240" r="3"/>
+    <circle cx="609" cy="252" r="3"/>
+    <circle cx="624" cy="265" r="3"/>
+    <circle cx="640" cy="280" r="3"/>
+    <circle cx="655" cy="290" r="3"/>
+    <circle cx="671" cy="287" r="3"/>
+    <circle cx="686" cy="280" r="3"/>
+    <circle cx="702" cy="265" r="3"/>
+    <circle cx="717" cy="248" r="3"/>
+    <circle cx="733" cy="235" r="3"/>
+    <circle cx="748" cy="232" r="3"/>
+    <circle cx="764" cy="240" r="3"/>
+    <circle cx="779" cy="252" r="3"/>
+    <circle cx="794" cy="262" r="3"/>
+    <circle cx="810" cy="280" r="3"/>
+    <circle cx="825" cy="298" r="3"/>
+    <circle cx="840" cy="312" r="3"/>
+  </g>
+
+  <!-- Footnote -->
+  <text x="60" y="478" class="footnote">Recessões sombreadas. Fonte: Dept. de Comércio – ABA.</text>
+</svg>

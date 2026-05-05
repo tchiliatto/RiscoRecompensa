@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.55; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .endpoint { font-size: 11px; fill: #1c2a40; font-weight: 700; paint-order: stroke; stroke: #ecead8; stroke-width: 4px; stroke-linejoin: round; }
+      .dot { fill: #2f5fa6; }
+      .endpoint-dot { fill: #b0623a; }
+      .anomaly-dot { fill: #888; }
+      .footnote { font-style: italic; font-size: 10px; fill: #2a3a55; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 1.2</text>
+
+  <!-- Outer chart frame -->
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <!-- Title bar (two lines centered) -->
+  <rect x="70" y="70" width="580" height="40" class="title-bar"/>
+  <text x="360" y="88" text-anchor="middle" class="title-text">PERDAS DE CRÉDITO COMO % DA MÉDIA DO SALDO</text>
+  <text x="360" y="103" text-anchor="middle" class="title-text">LÍQUIDO A RECEBER (ANR)</text>
+
+  <!-- Gridlines -->
+  <g class="grid">
+    <line x1="86" y1="130" x2="640" y2="130"/>
+    <line x1="86" y1="200" x2="640" y2="200"/>
+    <line x1="86" y1="270" x2="640" y2="270"/>
+    <line x1="86" y1="340" x2="640" y2="340"/>
+    <line x1="86" y1="410" x2="640" y2="410"/>
+  </g>
+
+  <!-- Y tick labels -->
+  <g class="tick-text" text-anchor="end">
+    <text x="82" y="134">1,50</text>
+    <text x="82" y="204">1,25</text>
+    <text x="82" y="274">1,00</text>
+    <text x="82" y="344">0,75</text>
+    <text x="82" y="414">0,50</text>
+  </g>
+
+  <!-- X-axis -->
+  <line x1="86" y1="410" x2="640" y2="410" class="axis"/>
+
+  <!-- X tick labels -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="86"  y="425">74</text>
+    <text x="142" y="425">75</text>
+    <text x="198" y="425">76</text>
+    <text x="254" y="425">77</text>
+    <text x="310" y="425">78</text>
+    <text x="366" y="425">79</text>
+    <text x="422" y="425">80</text>
+    <text x="478" y="425">81</text>
+    <text x="534" y="425">82</text>
+    <text x="590" y="425">83</text>
+    <text x="640" y="425">84</text>
+    <text x="640" y="439" font-style="italic">1° trim.</text>
+  </g>
+
+  <!-- Annotations -->
+  <text x="76"  y="305" class="endpoint" text-anchor="end">,89</text>
+  <text x="366" y="166" text-anchor="middle" class="endpoint">1,33</text>
+  <text x="628" y="335" class="endpoint" text-anchor="end">,74</text>
+
+  <!-- Anomaly dot 1976 = 1.49 (separate point, with footnote marker *) -->
+  <circle cx="198" cy="133" r="3.2" class="anomaly-dot"/>
+  <circle cx="190" cy="133" r="3.2" class="anomaly-dot"/>
+
+  <!-- Curve dots (quarterly, interpolated through anchors:
+       74:0.89, 75:0.95, 76:0.96, 77:1.00, 78:1.15, 79:1.33, 80:1.30,
+       81:1.20, 82:1.05, 83:0.85, 84Q1:0.74) -->
+  <g class="dot">
+    <circle cx="86"  cy="301" r="3.2"/>
+    <circle cx="100" cy="297" r="3.2"/>
+    <circle cx="114" cy="293" r="3.2"/>
+    <circle cx="128" cy="289" r="3.2"/>
+    <circle cx="142" cy="284" r="3.2"/>
+    <circle cx="156" cy="284" r="3.2"/>
+    <circle cx="170" cy="284" r="3.2"/>
+    <circle cx="184" cy="283" r="3.2"/>
+    <circle cx="198" cy="282" r="3.2"/>
+    <circle cx="212" cy="279" r="3.2"/>
+    <circle cx="226" cy="277" r="3.2"/>
+    <circle cx="240" cy="273" r="3.2"/>
+    <circle cx="254" cy="270" r="3.2"/>
+    <circle cx="268" cy="263" r="3.2"/>
+    <circle cx="282" cy="254" r="3.2"/>
+    <circle cx="296" cy="242" r="3.2"/>
+    <circle cx="310" cy="228" r="3.2"/>
+    <circle cx="324" cy="216" r="3.2"/>
+    <circle cx="338" cy="203" r="3.2"/>
+    <circle cx="352" cy="190" r="3.2"/>
+    <circle cx="366" cy="178" r="3.2"/>
+    <circle cx="380" cy="178" r="3.2"/>
+    <circle cx="394" cy="180" r="3.2"/>
+    <circle cx="408" cy="183" r="3.2"/>
+    <circle cx="422" cy="186" r="3.2"/>
+    <circle cx="436" cy="194" r="3.2"/>
+    <circle cx="450" cy="201" r="3.2"/>
+    <circle cx="464" cy="208" r="3.2"/>
+    <circle cx="478" cy="214" r="3.2"/>
+    <circle cx="492" cy="225" r="3.2"/>
+    <circle cx="506" cy="235" r="3.2"/>
+    <circle cx="520" cy="246" r="3.2"/>
+    <circle cx="534" cy="256" r="3.2"/>
+    <circle cx="548" cy="270" r="3.2"/>
+    <circle cx="562" cy="284" r="3.2"/>
+    <circle cx="576" cy="298" r="3.2"/>
+    <circle cx="590" cy="312" r="3.2"/>
+    <circle cx="606" cy="322" r="3.2"/>
+    <circle cx="622" cy="333" r="3.2"/>
+    <circle cx="640" cy="343" r="3.2"/>
+  </g>
+
+  <!-- Highlighted endpoints (start, peak, end) -->
+  <circle cx="86"  cy="301" r="4.2" class="endpoint-dot"/>
+  <circle cx="366" cy="178" r="4.2" class="endpoint-dot"/>
+  <circle cx="640" cy="343" r="4.2" class="endpoint-dot"/>
+
+  <!-- Footnote -->
+  <text x="86" y="465" class="footnote">* 1,49% em 1976 incluiu um débito especial, oriundo de mudança de política de</text>
+  <text x="86" y="478" class="footnote">contabilização de perdas, que se tornou mais restritiva.</text>
+</svg>

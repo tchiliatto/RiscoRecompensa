@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .curve-comp { stroke: #2f5fa6; stroke-width: 2; fill: none; }
+      .curve-cred { stroke: #b0623a; stroke-width: 2; fill: none; }
+      .label-line { font-size: 11px; fill: #1c2a40; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .footnote { font-size: 10px; fill: #1c2a40; font-style: italic; }
+      .marker-c { fill: #2f5fa6; }
+      .marker-d { fill: #b0623a; }
+      .reference-line { stroke: #2a3a55; stroke-width: 0.8; stroke-dasharray: 3,2; }
+    </style>
+  </defs>
+
+  <rect width="700" height="520" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 6.2</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <rect x="70" y="70" width="580" height="28" class="title-bar"/>
+  <text x="360" y="89" text-anchor="middle" class="title-text">SCORAGEM COMPORTAMENTAL vs SCORAGEM DE CRÉDITO</text>
+
+  <!-- Y label -->
+  <text x="78" y="135" class="axis-label">% de</text>
+  <text x="78" y="148" class="axis-label">perdas</text>
+  <text x="78" y="161" class="axis-label">em 18</text>
+  <text x="78" y="174" class="axis-label">meses</text>
+
+  <!-- Y axis 0-90, height 290 (130-420). step 10 -->
+  <g class="grid">
+    <line x1="130" y1="130" x2="640" y2="130"/>
+    <line x1="130" y1="162" x2="640" y2="162"/>
+    <line x1="130" y1="194" x2="640" y2="194"/>
+    <line x1="130" y1="226" x2="640" y2="226"/>
+    <line x1="130" y1="259" x2="640" y2="259"/>
+    <line x1="130" y1="291" x2="640" y2="291"/>
+    <line x1="130" y1="323" x2="640" y2="323"/>
+    <line x1="130" y1="355" x2="640" y2="355"/>
+    <line x1="130" y1="388" x2="640" y2="388"/>
+    <line x1="130" y1="420" x2="640" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="126" y="134">90</text>
+    <text x="126" y="166">80</text>
+    <text x="126" y="198">70</text>
+    <text x="126" y="230">60</text>
+    <text x="126" y="263">50</text>
+    <text x="126" y="295">40</text>
+    <text x="126" y="327">30</text>
+    <text x="126" y="359">20</text>
+    <text x="126" y="392">10</text>
+    <text x="126" y="424">0</text>
+  </g>
+
+  <line x1="130" y1="420" x2="640" y2="420" class="axis"/>
+
+  <!-- X axis 0-100, width 510 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="130" y="438">0</text>
+    <text x="181" y="438">10</text>
+    <text x="232" y="438">20</text>
+    <text x="283" y="438">30</text>
+    <text x="334" y="438">40</text>
+    <text x="385" y="438">50</text>
+    <text x="436" y="438">60</text>
+    <text x="487" y="438">70</text>
+    <text x="538" y="438">80</text>
+    <text x="589" y="438">90</text>
+    <text x="640" y="438">100</text>
+  </g>
+  <text x="135" y="455" class="axis-label">BAIXO</text>
+  <text x="385" y="455" text-anchor="middle" class="axis-label">% DE CONTAS POR SCORE</text>
+  <text x="640" y="455" text-anchor="end" class="axis-label">ALTO</text>
+
+  <!-- Score comportamental: rises sharply (steeper) -->
+  <path d="M 130,420
+           Q 200,300 280,220
+           Q 370,165 450,142
+           Q 540,135 640,132" class="curve-comp"/>
+
+  <!-- Score de crédito: rises slower -->
+  <path d="M 130,420
+           Q 220,360 320,290
+           Q 410,235 500,200
+           Q 580,170 640,145" class="curve-cred"/>
+
+  <!-- Reference vertical line at 25% with markers (showing the 50%/70% identification example) -->
+  <line x1="258" y1="130" x2="258" y2="420" class="reference-line"/>
+  <circle cx="258" cy="245" r="4" class="marker-c"/>
+  <circle cx="258" cy="345" r="4" class="marker-d"/>
+
+  <!-- Curve labels -->
+  <text x="370" y="178" class="label-line">Score comportamental</text>
+  <text x="450" y="240" class="label-line">Score de crédito</text>
+
+  <!-- Footnote -->
+  <text x="78" y="478" class="footnote">Fonte: Fair, Isaac Companies — Viewpoints (dados derivados de um score comportamental em uso).</text>
+</svg>

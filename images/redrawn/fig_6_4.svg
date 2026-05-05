@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .fig-label { font-style: italic; font-size: 22px; fill: #1c2a40; }
+      .label { font-size: 14px; fill: #1c2a40; text-anchor: middle; }
+      .label-bold { font-size: 14px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .axis-line { stroke: #2f5fa6; stroke-width: 1.4; fill: none; }
+      .tick { stroke: #2f5fa6; stroke-width: 1.0; }
+      .center-line { stroke: #2f5fa6; stroke-width: 1.4; }
+    </style>
+    <marker id="ah-down" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+    <marker id="ah-up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="480" class="paper"/>
+
+  <text x="760" y="55" text-anchor="end" class="fig-label">Figura 6.4</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="80" width="720" height="370" class="frame"/>
+
+  <!-- Inner content frame -->
+  <rect x="80" y="120" width="640" height="290" fill="none" stroke="#2a3a55" stroke-width="0.8"/>
+
+  <!-- "Ponto de observação" title at top center -->
+  <text x="400" y="170" class="label">Ponto de</text>
+  <text x="400" y="186" class="label">observação</text>
+
+  <!-- Vertical center line with arrows pointing inward to center -->
+  <line x1="400" y1="195" x2="400" y2="290" class="center-line"/>
+  <line x1="400" y1="290" x2="400" y2="305" class="center-line" marker-end="url(#ah-down)"/>
+  <line x1="400" y1="320" x2="400" y2="305" class="center-line" marker-end="url(#ah-up)"/>
+  <line x1="400" y1="320" x2="400" y2="395" class="center-line"/>
+
+  <!-- Left timeline (Meses) -->
+  <line x1="200" y1="305" x2="395" y2="305" class="axis-line"/>
+  <!-- ticks on left axis -->
+  <line x1="200" y1="298" x2="200" y2="312" class="tick"/>
+  <line x1="240" y1="298" x2="240" y2="312" class="tick"/>
+  <line x1="280" y1="298" x2="280" y2="312" class="tick"/>
+  <line x1="320" y1="298" x2="320" y2="312" class="tick"/>
+  <line x1="360" y1="298" x2="360" y2="312" class="tick"/>
+
+  <!-- Left "Meses" label -->
+  <text x="290" y="288" class="label">Meses</text>
+
+  <!-- Left description -->
+  <text x="290" y="345" class="label-bold">Desempenho</text>
+  <text x="290" y="365" class="label-bold">observado</text>
+  <text x="290" y="385" class="label">(período de observação)</text>
+
+  <!-- Right timeline -->
+  <line x1="405" y1="305" x2="600" y2="305" class="axis-line"/>
+  <line x1="445" y1="298" x2="445" y2="312" class="tick"/>
+  <line x1="485" y1="298" x2="485" y2="312" class="tick"/>
+  <line x1="525" y1="298" x2="525" y2="312" class="tick"/>
+  <line x1="565" y1="298" x2="565" y2="312" class="tick"/>
+  <line x1="600" y1="298" x2="600" y2="312" class="tick"/>
+
+  <text x="500" y="288" class="label">Meses</text>
+
+  <text x="510" y="345" class="label-bold">Desempenho</text>
+  <text x="510" y="365" class="label-bold">previsto</text>
+  <text x="510" y="385" class="label">(período de previsão)</text>
+</svg>

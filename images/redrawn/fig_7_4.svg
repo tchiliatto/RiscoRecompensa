@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; }
+      .dot-ext { fill: #c5b790; }
+      .dot-int { fill: #2f5fa6; }
+      .label-line { font-style: italic; font-size: 12px; fill: #1c2a40; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 7.4</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <rect x="70" y="70" width="580" height="28" class="title-bar"/>
+  <text x="360" y="89" text-anchor="middle" class="title-text">CENTAVOS DISPENDIDOS POR US$ 1.00 COBRADO</text>
+
+  <!-- Y axis 0-40, height 290 (130 top, 420 bottom). step 10 -->
+  <g class="grid">
+    <line x1="100" y1="130" x2="640" y2="130"/>
+    <line x1="100" y1="202" x2="640" y2="202"/>
+    <line x1="100" y1="275" x2="640" y2="275"/>
+    <line x1="100" y1="347" x2="640" y2="347"/>
+    <line x1="100" y1="420" x2="640" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="96" y="134">40</text>
+    <text x="96" y="206">30</text>
+    <text x="96" y="279">20</text>
+    <text x="96" y="351">10</text>
+    <text x="96" y="424">0</text>
+  </g>
+
+  <line x1="100" y1="420" x2="640" y2="420" class="axis"/>
+
+  <!-- X axis 30-240, ticks every 30. Span 210, plot width 540. step 77 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="100" y="438">30</text>
+    <text x="177" y="438">60</text>
+    <text x="254" y="438">90</text>
+    <text x="331" y="438">120</text>
+    <text x="408" y="438">150</text>
+    <text x="486" y="438">180</text>
+    <text x="563" y="438">210</text>
+    <text x="640" y="438">240</text>
+  </g>
+
+  <text x="370" y="458" text-anchor="middle" class="axis-label">Tempo de Inadimplência</text>
+
+  <!-- Empresa externa (gray): rises rapidly from ~16 to ~33 by day 120, then plateaus near 33-34 -->
+  <g class="dot-ext">
+    <circle cx="100" cy="305" r="3"/>
+    <circle cx="115" cy="295" r="3"/>
+    <circle cx="130" cy="285" r="3"/>
+    <circle cx="145" cy="273" r="3"/>
+    <circle cx="160" cy="260" r="3"/>
+    <circle cx="175" cy="246" r="3"/>
+    <circle cx="190" cy="232" r="3"/>
+    <circle cx="205" cy="219" r="3"/>
+    <circle cx="220" cy="208" r="3"/>
+    <circle cx="235" cy="200" r="3"/>
+    <circle cx="250" cy="194" r="3"/>
+    <circle cx="265" cy="188" r="3"/>
+    <circle cx="280" cy="184" r="3"/>
+    <circle cx="295" cy="180" r="3"/>
+    <circle cx="310" cy="178" r="3"/>
+    <circle cx="325" cy="176" r="3"/>
+    <circle cx="345" cy="175" r="3"/>
+    <circle cx="365" cy="174" r="3"/>
+    <circle cx="385" cy="174" r="3"/>
+    <circle cx="405" cy="174" r="3"/>
+    <circle cx="425" cy="174" r="3"/>
+    <circle cx="445" cy="175" r="3"/>
+    <circle cx="465" cy="176" r="3"/>
+    <circle cx="485" cy="177" r="3"/>
+    <circle cx="510" cy="178" r="3"/>
+    <circle cx="540" cy="180" r="3"/>
+    <circle cx="570" cy="182" r="3"/>
+    <circle cx="600" cy="184" r="3"/>
+    <circle cx="630" cy="185" r="3"/>
+  </g>
+
+  <!-- Cobrança interna (blue): rises gradually, crosses gray around day 165 -->
+  <g class="dot-int">
+    <circle cx="100" cy="395" r="3"/>
+    <circle cx="115" cy="389" r="3"/>
+    <circle cx="130" cy="383" r="3"/>
+    <circle cx="145" cy="376" r="3"/>
+    <circle cx="160" cy="368" r="3"/>
+    <circle cx="175" cy="358" r="3"/>
+    <circle cx="190" cy="345" r="3"/>
+    <circle cx="205" cy="332" r="3"/>
+    <circle cx="220" cy="318" r="3"/>
+    <circle cx="235" cy="304" r="3"/>
+    <circle cx="250" cy="290" r="3"/>
+    <circle cx="265" cy="278" r="3"/>
+    <circle cx="280" cy="265" r="3"/>
+    <circle cx="295" cy="252" r="3"/>
+    <circle cx="310" cy="240" r="3"/>
+    <circle cx="325" cy="228" r="3"/>
+    <circle cx="345" cy="215" r="3"/>
+    <circle cx="365" cy="202" r="3"/>
+    <circle cx="385" cy="190" r="3"/>
+    <circle cx="405" cy="180" r="3"/>
+    <circle cx="425" cy="170" r="3"/>
+    <circle cx="445" cy="162" r="3"/>
+    <circle cx="465" cy="155" r="3"/>
+    <circle cx="485" cy="150" r="3"/>
+    <circle cx="510" cy="146" r="3"/>
+    <circle cx="540" cy="143" r="3"/>
+    <circle cx="570" cy="140" r="3"/>
+    <circle cx="600" cy="137" r="3"/>
+    <circle cx="630" cy="135" r="3"/>
+  </g>
+
+  <!-- Curve labels -->
+  <text x="220" y="240" class="label-line">Empresa</text>
+  <text x="220" y="254" class="label-line">externa</text>
+
+  <text x="450" y="216" class="label-line">Cobrança</text>
+  <text x="450" y="230" class="label-line">interna</text>
+</svg>

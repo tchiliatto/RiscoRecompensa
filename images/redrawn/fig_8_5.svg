@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.6; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .line-res { stroke: #c5b790; stroke-width: 1.6; fill: none; }
+      .line-trab { stroke: #2f5fa6; stroke-width: 1.6; fill: none; }
+      .dot-res { fill: #c5b790; }
+      .dot-trab { fill: #2f5fa6; }
+      .legend-text { font-size: 12px; fill: #1c2a40; }
+      .legend-bold { font-size: 12px; fill: #1c2a40; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 8.5</text>
+
+  <rect x="70" y="70" width="580" height="380" class="frame"/>
+
+  <!-- Legend at top -->
+  <text x="220" y="100" text-anchor="end" class="legend-bold">NÃO CONTACTADO:</text>
+  <circle cx="240" cy="96" r="5" class="dot-res"/>
+  <text x="252" y="100" class="legend-text">RESIDÊNCIA</text>
+  <circle cx="370" cy="96" r="5" class="dot-trab"/>
+  <text x="380" y="100" class="legend-bold">TRABALHO</text>
+
+  <!-- Y label -->
+  <text x="78" y="135" class="axis-label">Nº de</text>
+  <text x="78" y="148" class="axis-label">Contactos</text>
+
+  <!-- Vertical grid lines (hour marks 9-21, 13 lines) -->
+  <g class="grid">
+    <line x1="120" y1="130" x2="120" y2="420"/>
+    <line x1="160" y1="130" x2="160" y2="420"/>
+    <line x1="200" y1="130" x2="200" y2="420"/>
+    <line x1="240" y1="130" x2="240" y2="420"/>
+    <line x1="280" y1="130" x2="280" y2="420"/>
+    <line x1="320" y1="130" x2="320" y2="420"/>
+    <line x1="360" y1="130" x2="360" y2="420"/>
+    <line x1="400" y1="130" x2="400" y2="420"/>
+    <line x1="440" y1="130" x2="440" y2="420"/>
+    <line x1="480" y1="130" x2="480" y2="420"/>
+    <line x1="520" y1="130" x2="520" y2="420"/>
+    <line x1="560" y1="130" x2="560" y2="420"/>
+    <line x1="600" y1="130" x2="600" y2="420"/>
+  </g>
+
+  <line x1="120" y1="420" x2="600" y2="420" class="axis"/>
+
+  <!-- X axis labels (hours) -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="120" y="438">9</text>
+    <text x="160" y="438">10</text>
+    <text x="200" y="438">11</text>
+    <text x="240" y="438">12</text>
+    <text x="280" y="438">13</text>
+    <text x="320" y="438">14</text>
+    <text x="360" y="438">15</text>
+    <text x="400" y="438">16</text>
+    <text x="440" y="438">17</text>
+    <text x="480" y="438">18</text>
+    <text x="520" y="438">19</text>
+    <text x="560" y="438">20</text>
+    <text x="600" y="438">21</text>
+  </g>
+
+  <text x="360" y="458" text-anchor="middle" class="axis-label">Horas do dia</text>
+
+  <!-- Trabalho curve (blue): high in mid-day (people not at home), low evening
+       Peak around 11-13h, descending after 17h -->
+  <path d="M 120,330 L 160,200 L 200,220 L 240,225 L 280,235 L 320,250 L 360,260 L 400,290 L 440,330 L 480,380 L 520,410 L 560,415 L 600,418" class="line-trab"/>
+  <g class="dot-trab">
+    <circle cx="120" cy="330" r="4"/>
+    <circle cx="160" cy="200" r="4"/>
+    <circle cx="200" cy="220" r="4"/>
+    <circle cx="240" cy="225" r="4"/>
+    <circle cx="280" cy="235" r="4"/>
+    <circle cx="320" cy="250" r="4"/>
+    <circle cx="360" cy="260" r="4"/>
+    <circle cx="400" cy="290" r="4"/>
+    <circle cx="440" cy="330" r="4"/>
+    <circle cx="480" cy="380" r="4"/>
+    <circle cx="520" cy="410" r="4"/>
+    <circle cx="560" cy="415" r="4"/>
+    <circle cx="600" cy="418" r="4"/>
+  </g>
+
+  <!-- Residência curve (gray): low in mid-day (people are at work, not home), high evening
+       Inverted relative to trabalho — but original shows "não contactado" so high during work hours -->
+  <path d="M 120,310 L 160,280 L 200,260 L 240,260 L 280,265 L 320,265 L 360,275 L 400,290 L 440,300 L 480,260 L 520,210 L 560,180 L 600,170" class="line-res"/>
+  <g class="dot-res">
+    <circle cx="120" cy="310" r="4"/>
+    <circle cx="160" cy="280" r="4"/>
+    <circle cx="200" cy="260" r="4"/>
+    <circle cx="240" cy="260" r="4"/>
+    <circle cx="280" cy="265" r="4"/>
+    <circle cx="320" cy="265" r="4"/>
+    <circle cx="360" cy="275" r="4"/>
+    <circle cx="400" cy="290" r="4"/>
+    <circle cx="440" cy="300" r="4"/>
+    <circle cx="480" cy="260" r="4"/>
+    <circle cx="520" cy="210" r="4"/>
+    <circle cx="560" cy="180" r="4"/>
+    <circle cx="600" cy="170" r="4"/>
+  </g>
+</svg>

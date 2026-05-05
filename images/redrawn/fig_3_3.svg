@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .header-bar { fill: #2a3a55; }
+      .header-text { fill: #ecead8; font-size: 11px; font-weight: 700; text-anchor: middle; letter-spacing: 0.4px; }
+      .row-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .col-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .cell-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; }
+      .cell-text-l { font-size: 11px; fill: #1c2a40; }
+      .footnote { font-size: 10px; font-style: italic; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="540" class="paper"/>
+
+  <text x="1060" y="48" text-anchor="end" class="fig-label">Figura 3.3</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="1020" height="430" class="frame"/>
+
+  <!-- Header bar -->
+  <rect x="40" y="70" width="1020" height="50" class="header-bar"/>
+
+  <!-- Column boundaries: 6 columns
+       PRODUTO | PROPOSTA NECESSÁRIA | "SCORAGEM" DE CRÉDITO | ANÁLISE DE GASTOS | INFORMAÇÕES "CREDIT BUREAUS" | CONFIRMAÇÃO DO CONSUMIDOR E GARANTIA
+       widths: 200, 150, 150, 150, 180, 190 (sum 1020)
+       x-starts: 40, 240, 390, 540, 690, 870, 1060 -->
+
+  <!-- Header text -->
+  <text x="140" y="98" class="header-text">PRODUTO</text>
+
+  <text x="315" y="92" class="header-text">PROPOSTA</text>
+  <text x="315" y="106" class="header-text">NECESSÁRIA</text>
+
+  <text x="465" y="92" class="header-text">"SCORAGEM"</text>
+  <text x="465" y="106" class="header-text">DE CRÉDITO</text>
+
+  <text x="615" y="92" class="header-text">ANÁLISE</text>
+  <text x="615" y="106" class="header-text">DE GASTOS</text>
+
+  <text x="780" y="92" class="header-text">INFORMAÇÕES</text>
+  <text x="780" y="106" class="header-text">"CREDIT BUREAUS"</text>
+
+  <text x="965" y="86" class="header-text">CONFIRMAÇÃO DO</text>
+  <text x="965" y="100" class="header-text">CONSUMIDOR</text>
+  <text x="965" y="114" class="header-text">E GARANTIA</text>
+
+  <!-- Vertical column lines -->
+  <line x1="240" y1="70" x2="240" y2="500" class="col-line"/>
+  <line x1="390" y1="70" x2="390" y2="500" class="col-line"/>
+  <line x1="540" y1="70" x2="540" y2="500" class="col-line"/>
+  <line x1="690" y1="70" x2="690" y2="500" class="col-line"/>
+  <line x1="870" y1="70" x2="870" y2="500" class="col-line"/>
+
+  <!-- Row dividers (under header at 120, then every 50 px for 7 data rows ending at 500) -->
+  <line x1="40" y1="120" x2="1060" y2="120" class="row-line"/>
+  <line x1="40" y1="170" x2="1060" y2="170" class="row-line"/>
+  <line x1="40" y1="220" x2="1060" y2="220" class="row-line"/>
+  <line x1="40" y1="265" x2="1060" y2="265" class="row-line"/>
+  <line x1="40" y1="310" x2="1060" y2="310" class="row-line"/>
+  <line x1="40" y1="355" x2="1060" y2="355" class="row-line"/>
+  <line x1="40" y1="405" x2="1060" y2="405" class="row-line"/>
+
+  <!-- Row 1: Produtos imobiliários -->
+  <text x="60" y="140" class="cell-text-l">Produtos</text>
+  <text x="60" y="155" class="cell-text-l">imobiliários</text>
+  <text x="315" y="148" class="cell-text">Detalhada</text>
+  <text x="465" y="142" class="cell-text">Não Para</text>
+  <text x="465" y="156" class="cell-text">Primeira Hipoteca</text>
+  <text x="615" y="148" class="cell-text">Sim</text>
+  <text x="780" y="148" class="cell-text">Sim</text>
+  <text x="965" y="148" class="cell-text">Completa</text>
+
+  <!-- Row 2: Grandes Linhas de Crédito -->
+  <text x="60" y="188" class="cell-text-l">Grandes Linhas de Crédito</text>
+  <text x="60" y="203" class="cell-text-l">Rotativo &amp; Pré-condições</text>
+  <text x="315" y="196" class="cell-text">Detalhada</text>
+  <text x="465" y="196" class="cell-text">Sim</text>
+  <text x="615" y="196" class="cell-text">Sim</text>
+  <text x="780" y="196" class="cell-text">Sim</text>
+  <text x="965" y="190" class="cell-text">Completa,</text>
+  <text x="965" y="204" class="cell-text">N.A.</text>
+
+  <!-- Row 3: Financiamento Segurado P/Veículos -->
+  <text x="60" y="238" class="cell-text-l">Financiamento Segurado</text>
+  <text x="60" y="253" class="cell-text-l">P/Veículos</text>
+  <text x="315" y="246" class="cell-text">Detalhada</text>
+  <text x="465" y="246" class="cell-text">Sim</text>
+  <text x="615" y="246" class="cell-text">Possível</text>
+  <text x="780" y="246" class="cell-text">Sim</text>
+  <text x="965" y="240" class="cell-text">Moderada,</text>
+  <text x="965" y="254" class="cell-text">Amortização</text>
+
+  <!-- Row 4: Cartões T & E -->
+  <text x="60" y="290" class="cell-text-l">Cartões T &amp; E</text>
+  <text x="315" y="284" class="cell-text">Detalhada ou</text>
+  <text x="315" y="298" class="cell-text">Abreviada</text>
+  <text x="465" y="290" class="cell-text">Sim</text>
+  <text x="615" y="284" class="cell-text">Renda</text>
+  <text x="615" y="298" class="cell-text">Mínima</text>
+  <text x="780" y="290" class="cell-text">Sim</text>
+  <text x="965" y="284" class="cell-text">Moderada,</text>
+  <text x="965" y="298" class="cell-text">N.A.</text>
+
+  <!-- Row 5: Cartões Bancários -->
+  <text x="60" y="335" class="cell-text-l">Cartões Bancários</text>
+  <text x="315" y="329" class="cell-text">Detalhada ou</text>
+  <text x="315" y="343" class="cell-text">Abreviada</text>
+  <text x="465" y="335" class="cell-text">Sim</text>
+  <text x="615" y="329" class="cell-text">Renda</text>
+  <text x="615" y="343" class="cell-text">Mínima</text>
+  <text x="780" y="335" class="cell-text">Sim</text>
+  <text x="965" y="329" class="cell-text">Moderada,</text>
+  <text x="965" y="343" class="cell-text">N.A.</text>
+
+  <!-- Row 6: Pequenos Empréstimos Pessoais -->
+  <text x="60" y="375" class="cell-text-l">Pequenos Empréstimos</text>
+  <text x="60" y="390" class="cell-text-l">Pessoais</text>
+  <text x="315" y="383" class="cell-text">Abreviada</text>
+  <text x="465" y="383" class="cell-text">Sim</text>
+  <text x="615" y="383" class="cell-text">Não</text>
+  <text x="780" y="383" class="cell-text">Sim</text>
+  <text x="965" y="377" class="cell-text">Mínima,</text>
+  <text x="965" y="391" class="cell-text">N.A.</text>
+
+  <!-- Row 7: Cartões de Loja e Crédito -->
+  <text x="60" y="425" class="cell-text-l">Cartões de Loja</text>
+  <text x="60" y="440" class="cell-text-l">e Crédito</text>
+  <text x="315" y="433" class="cell-text">Abreviada</text>
+  <text x="465" y="433" class="cell-text">Sim</text>
+  <text x="615" y="433" class="cell-text">Não</text>
+  <text x="780" y="433" class="cell-text">Possível</text>
+  <text x="965" y="427" class="cell-text">Mínima,</text>
+  <text x="965" y="441" class="cell-text">N.A.</text>
+
+  <!-- Footnote -->
+  <text x="60" y="475" class="footnote">Se a aplicação pelo "credit scoring" (i.e., não consulta ao escore na proposta — agora do score de corte).</text>
+</svg>

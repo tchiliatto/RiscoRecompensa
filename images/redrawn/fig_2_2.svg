@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.3px; }
+      .fig-label { font-style: italic; font-size: 20px; fill: #1c2a40; }
+      .node-line { stroke: #2a3a55; stroke-width: 0.9; fill: none; }
+      .node-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; }
+      .node-text-b { font-size: 11px; fill: #1c2a40; text-anchor: middle; font-weight: 600; }
+      .row-label { font-size: 10px; fill: #1c2a40; font-weight: 700; letter-spacing: 0.5px; }
+      .product { font-size: 10px; fill: #1c2a40; text-anchor: middle; }
+      .footnote { font-size: 10px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="720" class="paper"/>
+
+  <text x="960" y="50" text-anchor="end" class="fig-label">Figura 2.2</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="920" height="600" class="frame"/>
+
+  <!-- Title bar -->
+  <rect x="40" y="70" width="920" height="32" class="title-bar"/>
+  <text x="500" y="91" text-anchor="middle" class="title-text">CITICORP: PRODUTOS TÍPICOS DE CRÉDITO AO CONSUMIDOR</text>
+
+  <!-- Root: CONSUMIDOR -->
+  <text x="500" y="138" class="node-text-b">CONSUMIDOR</text>
+  <line x1="450" y1="148" x2="550" y2="148" class="node-line"/>
+
+  <!-- Connectors root -> level 1 -->
+  <line x1="500" y1="148" x2="500" y2="158" class="node-line"/>
+  <line x1="260" y1="158" x2="740" y2="158" class="node-line"/>
+  <line x1="260" y1="158" x2="260" y2="175" class="node-line"/>
+  <line x1="740" y1="158" x2="740" y2="175" class="node-line"/>
+
+  <!-- Level 1 -->
+  <text x="260" y="190" class="node-text-b">Prazo Fixo / Prestação</text>
+  <text x="740" y="190" class="node-text-b">Rotativo</text>
+
+  <!-- L1 -> L2 connectors -->
+  <line x1="260" y1="198" x2="260" y2="208" class="node-line"/>
+  <line x1="155" y1="208" x2="395" y2="208" class="node-line"/>
+  <line x1="155" y1="208" x2="155" y2="225" class="node-line"/>
+  <line x1="395" y1="208" x2="395" y2="225" class="node-line"/>
+
+  <line x1="740" y1="198" x2="740" y2="208" class="node-line"/>
+  <line x1="640" y1="208" x2="855" y2="208" class="node-line"/>
+  <line x1="640" y1="208" x2="640" y2="225" class="node-line"/>
+  <line x1="855" y1="208" x2="855" y2="225" class="node-line"/>
+
+  <!-- Level 2: Direto / Indireto -->
+  <text x="155" y="240" class="node-text-b">Direto</text>
+  <text x="395" y="240" class="node-text-b">Indireto</text>
+  <text x="640" y="240" class="node-text-b">Direto</text>
+  <text x="855" y="240" class="node-text-b">Indireto <tspan font-weight="400">(1)</tspan></text>
+
+  <!-- L2 -> L3 connectors -->
+  <line x1="155" y1="248" x2="155" y2="258" class="node-line"/>
+  <line x1="105" y1="258" x2="210" y2="258" class="node-line"/>
+  <line x1="105" y1="258" x2="105" y2="275" class="node-line"/>
+  <line x1="210" y1="258" x2="210" y2="275" class="node-line"/>
+
+  <line x1="395" y1="248" x2="395" y2="258" class="node-line"/>
+  <line x1="345" y1="258" x2="450" y2="258" class="node-line"/>
+  <line x1="345" y1="258" x2="345" y2="275" class="node-line"/>
+  <line x1="450" y1="258" x2="450" y2="275" class="node-line"/>
+
+  <line x1="640" y1="248" x2="640" y2="258" class="node-line"/>
+  <line x1="585" y1="258" x2="700" y2="258" class="node-line"/>
+  <line x1="585" y1="258" x2="585" y2="275" class="node-line"/>
+  <line x1="700" y1="258" x2="700" y2="275" class="node-line"/>
+
+  <line x1="855" y1="248" x2="855" y2="275" class="node-line"/>
+
+  <!-- Level 3: Garantido / Não Garantido -->
+  <text x="105" y="290" class="node-text">Garantido</text>
+  <text x="210" y="290" class="node-text">Não Garantido</text>
+  <text x="345" y="290" class="node-text">Garantido</text>
+  <text x="450" y="290" class="node-text">Não Garantido</text>
+  <text x="585" y="290" class="node-text">Garantido</text>
+  <text x="700" y="290" class="node-text">Não Garantido</text>
+  <text x="855" y="290" class="node-text">Não Garantido</text>
+
+  <!-- Row labels (left margin) -->
+  <text x="50" y="240" class="row-label">TIPO DE</text>
+  <text x="50" y="252" class="row-label">CRÉDITO</text>
+
+  <text x="50" y="290" class="row-label">PRODUTOS</text>
+  <text x="50" y="302" class="row-label">TÍPICOS</text>
+
+  <!-- Connectors L3 -> products -->
+  <line x1="105" y1="298" x2="105" y2="318" class="node-line"/>
+  <line x1="210" y1="298" x2="210" y2="318" class="node-line"/>
+  <line x1="345" y1="298" x2="345" y2="318" class="node-line"/>
+  <line x1="450" y1="298" x2="450" y2="318" class="node-line"/>
+  <line x1="585" y1="298" x2="585" y2="318" class="node-line"/>
+  <line x1="700" y1="298" x2="700" y2="318" class="node-line"/>
+  <line x1="855" y1="298" x2="855" y2="318" class="node-line"/>
+
+  <!-- Products lists -->
+  <!-- PF Direto Garantido -->
+  <text x="105" y="335" class="product">Primeira</text>
+  <text x="105" y="349" class="product">hipoteca</text>
+  <text x="105" y="370" class="product">Segunda</text>
+  <text x="105" y="384" class="product">hipoteca</text>
+  <text x="105" y="405" class="product">Reforma</text>
+  <text x="105" y="419" class="product">de casa</text>
+
+  <!-- PF Direto Não Garantido -->
+  <text x="210" y="335" class="product">Empréstimos</text>
+  <text x="210" y="349" class="product">pessoais</text>
+
+  <!-- PF Indireto Garantido -->
+  <text x="345" y="335" class="product">Automóveis</text>
+  <text x="345" y="370" class="product">Casas</text>
+  <text x="345" y="384" class="product">pré-fabricadas</text>
+  <text x="345" y="405" class="product">Veículos</text>
+  <text x="345" y="419" class="product">de recreio</text>
+  <text x="345" y="440" class="product">Barcos</text>
+
+  <!-- PF Indireto Não Garantido -->
+  <text x="450" y="335" class="product">Empréstimos</text>
+  <text x="450" y="349" class="product">para</text>
+  <text x="450" y="363" class="product">estudantes</text>
+  <text x="450" y="377" class="product">(2)</text>
+
+  <!-- Rotativo Direto Garantido -->
+  <text x="585" y="335" class="product">Grandes</text>
+  <text x="585" y="349" class="product">linhas</text>
+  <text x="585" y="363" class="product">de crédito</text>
+  <text x="585" y="377" class="product">(garantidas</text>
+  <text x="585" y="391" class="product">por 1ª ou</text>
+  <text x="585" y="405" class="product">2ª hipotecas)</text>
+
+  <!-- Rotativo Direto Não Garantido -->
+  <text x="700" y="335" class="product">Cartões</text>
+  <text x="700" y="349" class="product">bancários</text>
+  <text x="700" y="370" class="product">Cartões</text>
+  <text x="700" y="384" class="product">T&amp;E</text>
+
+  <!-- Rotativo Indireto Não Garantido -->
+  <text x="855" y="335" class="product">Cartões</text>
+  <text x="855" y="349" class="product">privados/</text>
+  <text x="855" y="363" class="product">cartões</text>
+  <text x="855" y="377" class="product">de lojas</text>
+  <text x="855" y="391" class="product">de varejo</text>
+  <text x="855" y="412" class="product">Grandes</text>
+  <text x="855" y="426" class="product">linhas de</text>
+  <text x="855" y="440" class="product">crédito</text>
+  <text x="855" y="454" class="product">apoiadas por:</text>
+  <text x="855" y="475" class="product">— Cheque</text>
+  <text x="855" y="489" class="product">— Cartões</text>
+
+  <!-- Footnotes -->
+  <text x="60" y="630" class="footnote">(1) Pode ser com ou sem interveniência.</text>
+  <text x="60" y="650" class="footnote">(2) Usualmente garantidos pelo governo federal.</text>
+</svg>

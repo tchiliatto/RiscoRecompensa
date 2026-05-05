@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 1.0; fill: none; }
+      .label { font-style: italic; font-size: 12px; fill: #1c2a40; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .label-bold { font-size: 12px; font-weight: 700; fill: #1c2a40; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .dot { fill: #2f5fa6; }
+      .diag-arrow { stroke: #2f5fa6; stroke-width: 1.6; fill: none; }
+      .arrow-end { stroke: #2a3a55; stroke-width: 1.0; fill: none; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+    <marker id="ah-axis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a3a55"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="500" class="paper"/>
+
+  <text x="660" y="48" text-anchor="end" class="fig-label">Figura 3.2</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="620" height="400" class="frame"/>
+
+  <!-- Title bar -->
+  <rect x="40" y="70" width="620" height="32" class="title-bar"/>
+  <text x="350" y="91" text-anchor="middle" class="title-text">INVESTIGAÇÃO PARA O CRÉDITO</text>
+
+  <!-- Y axis arrow (up) -->
+  <line x1="120" y1="430" x2="120" y2="140" class="arrow-end" marker-end="url(#ah-axis)"/>
+  <!-- X axis arrow (right) -->
+  <line x1="120" y1="430" x2="600" y2="430" class="arrow-end" marker-end="url(#ah-axis)"/>
+
+  <!-- Y axis labels -->
+  <text x="112" y="148" text-anchor="end" class="label">Alto</text>
+  <text x="80" y="290" class="label-bold">$ Custos</text>
+  <text x="112" y="425" text-anchor="end" class="label">Baixo</text>
+
+  <!-- X axis labels -->
+  <text x="125" y="448" class="label">Baixo</text>
+  <text x="350" y="465" text-anchor="middle" class="label-bold">$ Risco</text>
+  <text x="595" y="448" text-anchor="end" class="label">Alto</text>
+
+  <!-- Diagonal of dots (Grau de Investigação) -->
+  <g class="dot">
+    <circle cx="135" cy="418" r="3.4"/>
+    <circle cx="153" cy="408" r="3.4"/>
+    <circle cx="171" cy="398" r="3.4"/>
+    <circle cx="189" cy="388" r="3.4"/>
+    <circle cx="207" cy="378" r="3.4"/>
+    <circle cx="225" cy="368" r="3.4"/>
+    <circle cx="243" cy="358" r="3.4"/>
+    <circle cx="261" cy="348" r="3.4"/>
+    <circle cx="279" cy="338" r="3.4"/>
+    <circle cx="297" cy="328" r="3.4"/>
+    <circle cx="315" cy="318" r="3.4"/>
+    <circle cx="333" cy="308" r="3.4"/>
+    <circle cx="351" cy="298" r="3.4"/>
+    <circle cx="369" cy="288" r="3.4"/>
+    <circle cx="387" cy="278" r="3.4"/>
+    <circle cx="405" cy="268" r="3.4"/>
+    <circle cx="423" cy="258" r="3.4"/>
+    <circle cx="441" cy="248" r="3.4"/>
+    <circle cx="459" cy="238" r="3.4"/>
+    <circle cx="477" cy="228" r="3.4"/>
+    <circle cx="495" cy="218" r="3.4"/>
+    <circle cx="513" cy="208" r="3.4"/>
+    <circle cx="531" cy="198" r="3.4"/>
+    <circle cx="549" cy="188" r="3.4"/>
+    <circle cx="567" cy="178" r="3.4"/>
+  </g>
+
+  <!-- Arrowhead on diagonal -->
+  <line x1="567" y1="178" x2="585" y2="168" class="diag-arrow" marker-end="url(#ah)"/>
+
+  <!-- "Grau de Investigação" rotated label along diagonal -->
+  <text x="320" y="290" transform="rotate(-29 320 290)" class="label-bold" text-anchor="middle">Grau de Investigação</text>
+</svg>

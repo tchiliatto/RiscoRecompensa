@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .title { font-style: italic; font-size: 16px; fill: #1c2a40; font-weight: 700; letter-spacing: 1.2px; }
+      .pyramid { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .ruled { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.4; }
+      .item { font-size: 12px; fill: #1c2a40; text-anchor: middle; }
+      .endpoint-label { font-style: italic; font-size: 14px; font-weight: 700; fill: #1c2a40; }
+      .axis-label { font-size: 11px; fill: #1c2a40; letter-spacing: 1px; font-weight: 700; }
+    </style>
+    <marker id="ah-up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+    <marker id="ah-down" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="540" class="paper"/>
+
+  <text x="760" y="48" text-anchor="end" class="fig-label">Figura 7.1</text>
+
+  <rect x="40" y="70" width="720" height="430" class="frame"/>
+
+  <text x="400" y="105" text-anchor="middle" class="title">A PIRÂMIDE DA COBRANÇA</text>
+
+  <!-- Faint ruled lines -->
+  <g class="ruled">
+    <line x1="60" y1="160" x2="740" y2="160"/>
+    <line x1="60" y1="195" x2="740" y2="195"/>
+    <line x1="60" y1="230" x2="740" y2="230"/>
+    <line x1="60" y1="265" x2="740" y2="265"/>
+    <line x1="60" y1="300" x2="740" y2="300"/>
+    <line x1="60" y1="335" x2="740" y2="335"/>
+    <line x1="60" y1="370" x2="740" y2="370"/>
+    <line x1="60" y1="405" x2="740" y2="405"/>
+    <line x1="60" y1="440" x2="740" y2="440"/>
+  </g>
+
+  <!-- Pyramid (apex top, base bottom). Apex at (400,150), base from (180,460) to (620,460) -->
+  <polygon points="400,150 180,460 620,460" class="pyramid"/>
+
+  <!-- ALTA arrow at apex -->
+  <line x1="400" y1="200" x2="400" y2="155" stroke="#2f5fa6" stroke-width="1.4" marker-end="url(#ah-up)"/>
+  <text x="400" y="145" text-anchor="middle" class="endpoint-label">ALTA</text>
+
+  <!-- BAIXA arrow at base -->
+  <line x1="195" y1="465" x2="180" y2="478" stroke="#2f5fa6" stroke-width="1.4" marker-end="url(#ah-down)"/>
+  <text x="170" y="490" text-anchor="end" class="endpoint-label">BAIXA</text>
+
+  <!-- Diagonal "PRIORIDADE TÍPICA DE PAGAMENTOS" label along left side -->
+  <text transform="rotate(-55 280 305)" x="280" y="305" class="axis-label" text-anchor="middle">PRIORIDADE TÍPICA DE PAGAMENTOS</text>
+
+  <!-- Items inside pyramid -->
+  <text x="400" y="200" class="item">Hipoteca</text>
+  <text x="400" y="235" class="item">Serviços públicos</text>
+  <text x="400" y="270" class="item">Financiamento</text>
+  <text x="400" y="284" class="item">do carro</text>
+  <text x="400" y="315" class="item">Empréstimo bancário</text>
+
+  <text x="320" y="350" class="item">Cartões T&amp;E</text>
+  <text x="480" y="345" class="item">Cartões bancários</text>
+  <text x="480" y="358" class="item">(visa-master card)</text>
+
+  <text x="320" y="390" class="item">Lojas</text>
+  <text x="480" y="390" class="item">Financeiras</text>
+
+  <text x="400" y="420" class="item">Cartões p/ combustível</text>
+
+  <text x="285" y="450" class="item">Despesas de</text>
+  <text x="285" y="464" class="item">educação</text>
+  <text x="515" y="450" class="item">Médicos e</text>
+  <text x="515" y="464" class="item">Dentistas</text>
+</svg>

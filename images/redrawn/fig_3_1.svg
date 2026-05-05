@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .box { fill: #f6f3df; stroke: #2a3a55; stroke-width: 1.0; }
+      .box-text { font-size: 10.5px; fill: #1c2a40; text-anchor: middle; }
+      .box-text-b { font-size: 10.5px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .arrow { stroke: #2f5fa6; stroke-width: 1.4; fill: none; }
+      .label-y { font-size: 10px; fill: #1c2a40; }
+      .label-n { font-size: 10px; fill: #b0623a; font-weight: 700; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="460" class="paper"/>
+
+  <text x="1060" y="48" text-anchor="end" class="fig-label">Figura 3.1</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="1020" height="370" class="frame"/>
+
+  <!-- Title bar -->
+  <rect x="40" y="70" width="1020" height="32" class="title-bar"/>
+  <text x="550" y="91" text-anchor="middle" class="title-text">FLUXO TÍPICO DE PROPOSTA DE CRÉDITO (NÃO PRÉ-ANALISADA)</text>
+
+  <!-- Start box -->
+  <rect x="60" y="180" width="115" height="60" rx="4" class="box"/>
+  <text x="117" y="205" class="box-text-b">Consumidor</text>
+  <text x="117" y="220" class="box-text">Envia Proposta</text>
+
+  <!-- Decision diamonds (5) at y=180-240, x = 200, 360, 520, 680, 840 -->
+  <!-- Helper diamond: cx=center, cy=210, w=140, h=80 -->
+  <!-- D1 -->
+  <polygon points="270,180 340,210 270,240 200,210" class="box"/>
+  <text x="270" y="207" class="box-text">Proposta</text>
+  <text x="270" y="220" class="box-text">completa?</text>
+
+  <!-- D2 -->
+  <polygon points="430,180 500,210 430,240 360,210" class="box"/>
+  <text x="430" y="200" class="box-text">Passa nos</text>
+  <text x="430" y="213" class="box-text">critérios de</text>
+  <text x="430" y="226" class="box-text">Seleção?</text>
+
+  <!-- D3 -->
+  <polygon points="590,180 660,210 590,240 520,210" class="box"/>
+  <text x="590" y="200" class="box-text">Passa na</text>
+  <text x="590" y="213" class="box-text">Análise da</text>
+  <text x="590" y="226" class="box-text">Carga de Gastos?</text>
+
+  <!-- D4 -->
+  <polygon points="750,180 820,210 750,240 680,210" class="box"/>
+  <text x="750" y="200" class="box-text">Passa na</text>
+  <text x="750" y="213" class="box-text">verificação do</text>
+  <text x="750" y="226" class="box-text">passado de crédito?</text>
+
+  <!-- D5 -->
+  <polygon points="910,180 980,210 910,240 840,210" class="box"/>
+  <text x="910" y="200" class="box-text">Dados requeridos</text>
+  <text x="910" y="213" class="box-text">da proposta</text>
+  <text x="910" y="226" class="box-text">confirmados?</text>
+
+  <!-- End box -->
+  <rect x="1000" y="180" width="55" height="60" rx="4" class="box"/>
+  <text x="1027" y="200" class="box-text-b">Concede</text>
+  <text x="1027" y="213" class="box-text">o Crédito</text>
+  <text x="1027" y="226" class="box-text">ao Proponente</text>
+
+  <!-- Horizontal Sim arrows -->
+  <path d="M 175,210 L 199,210" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 340,210 L 359,210" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 500,210 L 519,210" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 660,210 L 679,210" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 820,210 L 839,210" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 980,210 L 999,210" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- "Sim" labels above horizontal arrows -->
+  <text x="187" y="204" text-anchor="middle" class="label-y">Sim</text>
+  <text x="350" y="204" text-anchor="middle" class="label-y">Sim</text>
+  <text x="510" y="204" text-anchor="middle" class="label-y">Sim</text>
+  <text x="670" y="204" text-anchor="middle" class="label-y">Sim</text>
+  <text x="830" y="204" text-anchor="middle" class="label-y">Sim</text>
+  <text x="990" y="204" text-anchor="middle" class="label-y">Sim</text>
+
+  <!-- "Não" arrows going down to rejection boxes -->
+  <path d="M 270,240 L 270,310" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 430,240 L 430,310" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 590,240 L 590,310" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 750,240 L 750,310" class="arrow" marker-end="url(#ah)"/>
+  <path d="M 910,240 L 910,310" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- "Não" labels -->
+  <text x="280" y="262" class="label-n">Não</text>
+  <text x="440" y="262" class="label-n">Não</text>
+  <text x="600" y="262" class="label-n">Não</text>
+  <text x="760" y="262" class="label-n">Não</text>
+  <text x="920" y="262" class="label-n">Não</text>
+
+  <!-- Rejection boxes -->
+  <rect x="215" y="310" width="115" height="50" rx="4" class="box"/>
+  <text x="272" y="330" class="box-text">Devolve Proposta</text>
+  <text x="272" y="344" class="box-text">ao Consumidor</text>
+
+  <rect x="375" y="310" width="115" height="50" rx="4" class="box"/>
+  <text x="432" y="330" class="box-text">Carta de</text>
+  <text x="432" y="344" class="box-text">rejeição</text>
+
+  <rect x="535" y="310" width="115" height="50" rx="4" class="box"/>
+  <text x="592" y="330" class="box-text">Carta de</text>
+  <text x="592" y="344" class="box-text">rejeição</text>
+
+  <rect x="695" y="310" width="115" height="50" rx="4" class="box"/>
+  <text x="752" y="330" class="box-text">Carta de</text>
+  <text x="752" y="344" class="box-text">rejeição</text>
+
+  <rect x="855" y="310" width="115" height="50" rx="4" class="box"/>
+  <text x="912" y="330" class="box-text">Carta de</text>
+  <text x="912" y="344" class="box-text">rejeição</text>
+</svg>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .bar { fill: #c5b790; stroke: #2a3a55; stroke-width: 0.5; }
+      .line { stroke: #2f5fa6; stroke-width: 2; fill: none; }
+      .dot-line { fill: #2f5fa6; }
+      .legend-text { font-size: 11px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" class="paper"/>
+
+  <text x="760" y="48" text-anchor="end" class="fig-label">Figura 11.1</text>
+
+  <rect x="40" y="70" width="720" height="380" class="frame"/>
+
+  <rect x="40" y="70" width="720" height="28" class="title-bar"/>
+  <text x="400" y="89" text-anchor="middle" class="title-text">CRESCIMENTO DO PORTFÓLIO vs INADIMPLÊNCIA</text>
+
+  <!-- Y axis left: Empréstimos $ MM, range 0-60 -->
+  <text x="60" y="135" class="axis-label">Empréstimos</text>
+  <text x="60" y="148" class="axis-label">$ MM</text>
+
+  <g class="grid">
+    <line x1="120" y1="130" x2="680" y2="130"/>
+    <line x1="120" y1="178" x2="680" y2="178"/>
+    <line x1="120" y1="226" x2="680" y2="226"/>
+    <line x1="120" y1="275" x2="680" y2="275"/>
+    <line x1="120" y1="323" x2="680" y2="323"/>
+    <line x1="120" y1="371" x2="680" y2="371"/>
+    <line x1="120" y1="420" x2="680" y2="420"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="116" y="134">60</text>
+    <text x="116" y="182">50</text>
+    <text x="116" y="230">40</text>
+    <text x="116" y="279">30</text>
+    <text x="116" y="327">20</text>
+    <text x="116" y="375">10</text>
+    <text x="116" y="424">0</text>
+  </g>
+
+  <line x1="120" y1="420" x2="680" y2="420" class="axis"/>
+
+  <!-- Y axis right: % Inadimplência, range 1-7 -->
+  <text x="730" y="135" class="axis-label">%</text>
+  <text x="690" y="148" class="axis-label">Inadimp.</text>
+
+  <g class="tick-text" text-anchor="start">
+    <text x="684" y="134">7</text>
+    <text x="684" y="182">6</text>
+    <text x="684" y="230">5</text>
+    <text x="684" y="279">4</text>
+    <text x="684" y="327">3</text>
+    <text x="684" y="375">2</text>
+    <text x="684" y="424">1</text>
+  </g>
+
+  <!-- 8 quarterly bars (Year 1 Q1..Q4, Year 2 Q1..Q4). bars width 50, spacing 20. start x=140 -->
+  <!-- Bar values (loans MM): 12, 18, 24, 32, 40, 48, 54, 58. Heights from y=420 -->
+  <g>
+    <rect x="140" y="362" width="50" height="58" class="bar"/>
+    <rect x="210" y="333" width="50" height="87" class="bar"/>
+    <rect x="280" y="304" width="50" height="116" class="bar"/>
+    <rect x="350" y="265" width="50" height="155" class="bar"/>
+    <rect x="420" y="226" width="50" height="194" class="bar"/>
+    <rect x="490" y="187" width="50" height="233" class="bar"/>
+    <rect x="560" y="158" width="50" height="262" class="bar"/>
+    <rect x="630" y="139" width="50" height="281" class="bar"/>
+  </g>
+
+  <!-- X axis labels: bimestres T1, T2, T3, T4 for Year 1 and Year 2 -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="165" y="438">T1</text>
+    <text x="235" y="438">T2</text>
+    <text x="305" y="438">T3</text>
+    <text x="375" y="438">T4</text>
+    <text x="445" y="438">T1</text>
+    <text x="515" y="438">T2</text>
+    <text x="585" y="438">T3</text>
+    <text x="655" y="438">T4</text>
+  </g>
+  <text x="270" y="458" text-anchor="middle" class="axis-label">Ano 1</text>
+  <text x="550" y="458" text-anchor="middle" class="axis-label">Ano 2</text>
+
+  <!-- Inadimplência line (right axis): rises slowly Year 1 from ~1.5 to 2, then surges in Year 2 to 6.5 -->
+  <!-- Y mapping: 1=420, 7=130. Each unit = 48.3 px -->
+  <!-- Values: 1.5, 1.8, 2.0, 2.0, 2.5, 3.5, 5.0, 6.5 -->
+  <path d="M 165,395 L 235,381 L 305,372 L 375,372 L 445,348 L 515,299 L 585,227 L 655,154" class="line"/>
+  <g class="dot-line">
+    <circle cx="165" cy="395" r="4"/>
+    <circle cx="235" cy="381" r="4"/>
+    <circle cx="305" cy="372" r="4"/>
+    <circle cx="375" cy="372" r="4"/>
+    <circle cx="445" cy="348" r="4"/>
+    <circle cx="515" cy="299" r="4"/>
+    <circle cx="585" cy="227" r="4"/>
+    <circle cx="655" cy="154" r="4"/>
+  </g>
+
+  <!-- Legend at top right -->
+  <rect x="190" y="105" width="14" height="9" class="bar"/>
+  <text x="208" y="113" class="legend-text">Empréstimos cadastrados ($ MM)</text>
+  <line x1="430" y1="110" x2="450" y2="110" stroke="#2f5fa6" stroke-width="2"/>
+  <circle cx="440" cy="110" r="3" class="dot-line"/>
+  <text x="455" y="113" class="legend-text">% Inadimplência</text>
+</svg>

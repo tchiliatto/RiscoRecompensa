@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .ad-frame { fill: #f5f1de; stroke: #2a3a55; stroke-width: 1.4; }
+      .ad-inner { fill: none; stroke: #2a3a55; stroke-width: 0.6; }
+      .h-title { font-size: 38px; fill: #1c2a40; text-anchor: middle; font-weight: 900; letter-spacing: 1px; }
+      .h-call { font-size: 13px; fill: #1c2a40; text-anchor: middle; font-style: italic; }
+      .h-ban { font-size: 16px; fill: #1c2a40; text-anchor: middle; font-weight: 700; letter-spacing: 0.5px; }
+      .bullet { font-size: 12px; fill: #1c2a40; }
+      .h-cap { font-size: 14px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .body { font-size: 12px; fill: #1c2a40; text-anchor: middle; }
+      .h-name { font-size: 16px; fill: #1c2a40; text-anchor: middle; font-weight: 700; letter-spacing: 0.6px; }
+      .footer { font-size: 11px; fill: #1c2a40; text-anchor: middle; font-style: italic; }
+      .divider { stroke: #2a3a55; stroke-width: 0.8; }
+    </style>
+  </defs>
+
+  <rect width="600" height="760" class="paper"/>
+
+  <!-- Outer ad frame -->
+  <rect x="40" y="30" width="520" height="700" class="ad-frame"/>
+  <rect x="55" y="45" width="490" height="670" class="ad-inner"/>
+
+  <!-- Headline -->
+  <text x="300" y="100" class="h-title">ALÍVIO DE</text>
+  <text x="300" y="140" class="h-title">DÍVIDA</text>
+
+  <!-- Call -->
+  <text x="300" y="172" class="h-call">Ligue para 123-4567 dia e noite para ter</text>
+  <text x="300" y="188" class="h-call">uma explicação gravada sobre como…</text>
+
+  <line x1="100" y1="206" x2="500" y2="206" class="divider"/>
+
+  <text x="300" y="232" class="h-ban">UMA NOVA LEI FEDERAL (OUT. 79)</text>
+  <text x="300" y="252" class="h-ban">PODE AJUDÁ-LO…</text>
+
+  <!-- Bullets in two columns -->
+  <g class="bullet">
+    <text x="80" y="290">○ evitar falência;</text>
+    <text x="80" y="310">○ parar pressão de penhora;</text>
+    <text x="80" y="330">○ proteger pensões;</text>
+    <text x="80" y="350">○ evitar perda de penhora;</text>
+    <text x="80" y="370">○ parar perda da pensão;</text>
+    <text x="80" y="390">○ sair em paz de espírito;</text>
+
+    <text x="320" y="290">○ parar reintegração de posse;</text>
+    <text x="320" y="310">○ rebaixar pagamentos do carro;</text>
+    <text x="320" y="330">○ manter a sua propriedade;</text>
+    <text x="320" y="350">○ cancelar penhoras de salário;</text>
+    <text x="320" y="370">○ sempre poder pagar;</text>
+    <text x="320" y="390">○ liberar empréstimos.</text>
+  </g>
+
+  <line x1="100" y1="412" x2="500" y2="412" class="divider"/>
+
+  <text x="300" y="436" class="h-cap">O CAPÍTULO 13 FORNECE ALÍVIO IMEDIATO</text>
+  <text x="300" y="458" class="body">Para indivíduos, casais, pequenos negócios individuais.</text>
+
+  <line x1="100" y1="478" x2="500" y2="478" class="divider"/>
+
+  <text x="300" y="502" class="h-cap">NÃO PRECISAMOS DINHEIRO PARA COMEÇAR</text>
+  <text x="300" y="524" class="body">E não cobramos consulta. Ligue para marcar um</text>
+  <text x="300" y="540" class="body">encontro confidencial.</text>
+
+  <line x1="100" y1="562" x2="500" y2="562" class="divider"/>
+
+  <text x="300" y="592" class="h-name">CENTRO LEGAL DE FALÊNCIAS</text>
+  <text x="300" y="616" class="h-name">123-4567</text>
+
+  <text x="300" y="650" class="body">Edifício Profissional. Av. Principal, Hometown, U.S.A.</text>
+
+  <line x1="100" y1="672" x2="500" y2="672" class="divider"/>
+
+  <text x="300" y="696" class="footer">FALÊNCIA TRADICIONAL TAMBÉM DISPONÍVEL.</text>
+</svg>

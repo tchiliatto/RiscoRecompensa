@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .header-bar { fill: #2a3a55; }
+      .header-text { fill: #ecead8; font-size: 12px; font-weight: 700; text-anchor: middle; letter-spacing: 0.6px; }
+      .row-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .col-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .cell-bold { font-size: 12px; fill: #1c2a40; font-weight: 700; }
+      .cell { font-size: 11px; fill: #1c2a40; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="660" class="paper"/>
+
+  <text x="1060" y="48" text-anchor="end" class="fig-label">Figura 3.5</text>
+
+  <!-- Outer frame -->
+  <rect x="40" y="70" width="1020" height="560" class="frame"/>
+
+  <!-- Header bar -->
+  <rect x="40" y="70" width="1020" height="32" class="header-bar"/>
+
+  <!-- 3 columns: 220 | 380 | 420  | starts: 40, 260, 640, 1060 -->
+  <text x="150" y="91" class="header-text">CANAL DE VENDAS</text>
+  <text x="450" y="91" class="header-text">DEFINIÇÃO</text>
+  <text x="850" y="91" class="header-text">MÉTODO DE SELEÇÃO</text>
+
+  <!-- Vertical column lines -->
+  <line x1="260" y1="70" x2="260" y2="630" class="col-line"/>
+  <line x1="640" y1="70" x2="640" y2="630" class="col-line"/>
+
+  <!-- Row dividers -->
+  <line x1="40" y1="102" x2="1060" y2="102" class="row-line"/>
+  <line x1="40" y1="232" x2="1060" y2="232" class="row-line"/>
+  <line x1="40" y1="320" x2="1060" y2="320" class="row-line"/>
+  <line x1="40" y1="378" x2="1060" y2="378" class="row-line"/>
+  <line x1="40" y1="490" x2="1060" y2="490" class="row-line"/>
+
+  <!-- Row 1: Mala Direta Pré-Analisada -->
+  <text x="60" y="125" class="cell-bold">Mala Direta</text>
+  <text x="60" y="142" class="cell-bold">Pré-Analisada</text>
+
+  <text x="280" y="125" class="cell">A clientes pré-selecionados, é</text>
+  <text x="280" y="141" class="cell">oferecida uma linha de crédito</text>
+  <text x="280" y="157" class="cell">por carta, sujeita a requisitos</text>
+  <text x="280" y="173" class="cell">mínimos para a aprovação</text>
+  <text x="280" y="189" class="cell">final.</text>
+
+  <text x="660" y="125" class="cell">Adquirem-se listas cadastrais de</text>
+  <text x="660" y="141" class="cell">consumidores, das quais selecionamos</text>
+  <text x="660" y="157" class="cell">clientes baseando-nos em seus dados</text>
+  <text x="660" y="173" class="cell">cadastrais e no passado de crédito</text>
+  <text x="660" y="189" class="cell">(existentes nas próprias listas ou a</text>
+  <text x="660" y="205" class="cell">elas associáveis), que são avaliados</text>
+  <text x="660" y="221" class="cell">por critérios subjetivos de análise ou</text>
+  <text x="660" y="237" class="cell">por técnicas estatísticas (score de</text>
+  <text x="660" y="253" class="cell">crédito).</text>
+
+  <!-- Row 2: Indireto -->
+  <text x="60" y="275" class="cell-bold">Indireto</text>
+
+  <text x="280" y="255" class="cell">Propostas originadas de</text>
+  <text x="280" y="271" class="cell">agentes distribuidores,</text>
+  <text x="280" y="287" class="cell">agentes corretores, ou</text>
+  <text x="280" y="303" class="cell">comerciantes.</text>
+
+  <text x="660" y="275" class="cell">Critérios de avaliação subjetivos, ou</text>
+  <text x="660" y="291" class="cell">sistema estatístico de scoragem são</text>
+  <text x="660" y="307" class="cell">aplicados a cada proposta.</text>
+
+  <!-- Row 3: Pessoal -->
+  <text x="60" y="350" class="cell-bold">Pessoal</text>
+
+  <text x="280" y="343" class="cell">Proposta feita pelo próprio</text>
+  <text x="280" y="359" class="cell">cliente em uma filial.</text>
+
+  <text x="660" y="350" class="cell">O mesmo do canal acima.</text>
+
+  <!-- Row 4: Mostradores (Take-One) -->
+  <text x="60" y="408" class="cell-bold">Mostradores</text>
+  <text x="60" y="424" class="cell-bold">(Take-One)</text>
+
+  <text x="280" y="400" class="cell">Propostas são pegas em</text>
+  <text x="280" y="416" class="cell">mostradores (displays) de</text>
+  <text x="280" y="432" class="cell">balcões de restaurante,</text>
+  <text x="280" y="448" class="cell">aeroportos, lojas, etc, e</text>
+  <text x="280" y="464" class="cell">enviadas pelo correio para</text>
+  <text x="280" y="480" class="cell">centrais de análise e</text>
+  <text x="280" y="496" class="cell">processamento.</text>
+
+  <text x="660" y="408" class="cell">Também o mesmo dos dois canais</text>
+  <text x="660" y="424" class="cell">acima.</text>
+
+  <!-- Row 5: Aquisição por Atacado -->
+  <text x="60" y="525" class="cell-bold">Aquisição</text>
+  <text x="60" y="541" class="cell-bold">por Atacado</text>
+
+  <text x="280" y="510" class="cell">Portfólios existentes de</text>
+  <text x="280" y="526" class="cell">crédito ao consumidor, em</text>
+  <text x="280" y="542" class="cell">funcionamento, são</text>
+  <text x="280" y="558" class="cell">comprados de outro</text>
+  <text x="280" y="574" class="cell">financiador.</text>
+
+  <text x="660" y="510" class="cell">A gerência faz análise detalhada do</text>
+  <text x="660" y="526" class="cell">portfólio do vendedor. A compra é</text>
+  <text x="660" y="542" class="cell">feita usualmente com o vendedor</text>
+  <text x="660" y="558" class="cell">garantindo os maus créditos por</text>
+  <text x="660" y="574" class="cell">determinado tempo.</text>
+</svg>

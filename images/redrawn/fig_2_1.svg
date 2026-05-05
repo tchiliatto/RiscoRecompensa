@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-main { font-size: 14px; font-weight: 600; letter-spacing: 1.5px; fill: #1c2a40; }
+      .title-sub  { font-style: italic; font-size: 12px; fill: #1c2a40; }
+      .ring-text  { font-size: 10px; letter-spacing: 1.4px; fill: #1c2a40; font-weight: 700; }
+      .node-fill  { fill: #ecead8; stroke: #2a3a55; stroke-width: 1.1; }
+      .node-text  { font-size: 11px; fill: #1c2a40; text-anchor: middle; }
+      .center-fill { fill: #ecead8; stroke: #2a3a55; stroke-width: 1.1; }
+      .center-ring { fill: none; stroke: #2a3a55; stroke-width: 0.8; }
+      .center-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .arrow-cyc { stroke: #2f5fa6; stroke-width: 1.6; fill: none; }
+      .arrow-in  { stroke: #2f5fa6; stroke-width: 1.2; fill: none; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5fa6"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="540" class="paper"/>
+
+  <!-- Outer frame -->
+  <rect x="40" y="50" width="620" height="470" class="frame"/>
+
+  <!-- Title -->
+  <text x="350" y="78" text-anchor="middle" class="title-main">O CICLO DE CRÉDITO</text>
+  <text x="350" y="96" text-anchor="middle" class="title-sub">Crédito ao Consumidor em Altos Volumes</text>
+  <line x1="80" y1="108" x2="620" y2="108" stroke="#2a3a55" stroke-width="0.6"/>
+
+  <!-- Cyclical arrows around outer ring (drawn first, behind nodes) -->
+  <!-- Planejamento (350,155) → Iniciação (525,245) -->
+  <path d="M 418,158 Q 490,165 510,210" class="arrow-cyc" marker-end="url(#ah)"/>
+  <!-- Iniciação (525,245) → Manutenção (465,430) -->
+  <path d="M 555,275 Q 600,360 510,408" class="arrow-cyc" marker-end="url(#ah)"/>
+  <!-- Manutenção (465,430) → Cobrança (235,430) -->
+  <path d="M 397,440 Q 350,475 295,442" class="arrow-cyc" marker-end="url(#ah)"/>
+  <!-- Cobrança (235,430) → Perdas (175,245) -->
+  <path d="M 188,408 Q 100,360 138,275" class="arrow-cyc" marker-end="url(#ah)"/>
+  <!-- Perdas (175,245) → Planejamento (350,155) -->
+  <path d="M 215,218 Q 250,170 282,160" class="arrow-cyc" marker-end="url(#ah)"/>
+
+  <!-- Inward arrows (each outer node feeds the center). Stop at outer edge of central circle (r=82) -->
+  <!-- Top: (350,189) → (350,220) -->
+  <path d="M 350,189 L 350,219" class="arrow-in" marker-end="url(#ah)"/>
+  <!-- Right (525,245): (478,260) → (430,275) -->
+  <path d="M 478,260 L 430,275" class="arrow-in" marker-end="url(#ah)"/>
+  <!-- Bottom-right (465,430): (425,406) → (404,358) -->
+  <path d="M 425,406 L 404,358" class="arrow-in" marker-end="url(#ah)"/>
+  <!-- Bottom-left (235,430): (273,406) → (296,358) -->
+  <path d="M 273,406 L 296,358" class="arrow-in" marker-end="url(#ah)"/>
+  <!-- Left (175,245): (232,260) → (270,275) -->
+  <path d="M 232,260 L 270,275" class="arrow-in" marker-end="url(#ah)"/>
+
+  <!-- Center group (drawn after arrows so it sits on top) -->
+  <g>
+    <circle cx="350" cy="300" r="80" class="center-fill"/>
+    <circle cx="350" cy="300" r="62" class="center-ring"/>
+    <circle cx="350" cy="300" r="46" class="center-fill"/>
+
+    <defs>
+      <path id="ring-top" d="M 280,300 A 70,70 0 0,1 420,300" fill="none"/>
+      <path id="ring-bot" d="M 420,300 A 70,70 0 0,1 280,300" fill="none"/>
+    </defs>
+    <text class="ring-text">
+      <textPath href="#ring-top" startOffset="50%" text-anchor="middle">INFORMAÇÕES GERENCIAIS</textPath>
+    </text>
+    <text class="ring-text">
+      <textPath href="#ring-bot" startOffset="50%" text-anchor="middle">Sistemas</textPath>
+    </text>
+
+    <text x="350" y="296" class="center-text">Gerenciamento</text>
+    <text x="350" y="310" class="center-text">do Risco</text>
+  </g>
+
+  <!-- Outer nodes (5), drawn after arrows -->
+  <!-- Top: Planejamento do Produto -->
+  <g>
+    <ellipse cx="350" cy="155" rx="68" ry="32" class="node-fill"/>
+    <text x="350" y="151" class="node-text">Planejamento</text>
+    <text x="350" y="166" class="node-text">do Produto</text>
+  </g>
+
+  <!-- Right: Iniciação ao Crédito -->
+  <g>
+    <ellipse cx="525" cy="245" rx="62" ry="32" class="node-fill"/>
+    <text x="525" y="241" class="node-text">Iniciação</text>
+    <text x="525" y="256" class="node-text">ao Crédito</text>
+  </g>
+
+  <!-- Bottom-right: Manutenção de Contas -->
+  <g>
+    <ellipse cx="465" cy="430" rx="68" ry="32" class="node-fill"/>
+    <text x="465" y="426" class="node-text">Manutenção</text>
+    <text x="465" y="441" class="node-text">de Contas</text>
+  </g>
+
+  <!-- Bottom-left: Cobrança -->
+  <g>
+    <ellipse cx="235" cy="430" rx="58" ry="30" class="node-fill"/>
+    <text x="235" y="434" class="node-text">Cobrança</text>
+  </g>
+
+  <!-- Left: Perdas de Crédito -->
+  <g>
+    <ellipse cx="175" cy="245" rx="60" ry="32" class="node-fill"/>
+    <text x="175" y="241" class="node-text">Perdas</text>
+    <text x="175" y="256" class="node-text">de Crédito</text>
+  </g>
+</svg>

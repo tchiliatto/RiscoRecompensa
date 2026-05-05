@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .grid-line { stroke: #2a3a55; stroke-width: 0.5; }
+      .header-text { font-size: 12px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .row-label { font-size: 11px; fill: #1c2a40; text-anchor: end; }
+      .cell-text { font-size: 11px; fill: #1c2a40; text-anchor: middle; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #1c2a40; }
+      .endpoint-label { font-size: 12px; fill: #1c2a40; font-weight: 700; }
+      .arrow-axis { stroke: #2a3a55; stroke-width: 0.8; fill: none; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a3a55"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="600" class="paper"/>
+
+  <text x="960" y="48" text-anchor="end" class="fig-label">Figura 7.3</text>
+
+  <rect x="40" y="70" width="920" height="490" class="frame"/>
+
+  <rect x="40" y="70" width="920" height="32" class="title-bar"/>
+  <text x="500" y="91" text-anchor="middle" class="title-text">ALTERNATIVAS DE ESTRATÉGIAS DE COBRANÇA</text>
+
+  <!-- Axis labels: Y "Score comportamental" Top-Left, X "Dias de atraso" implied across columns -->
+  <text x="60" y="125" class="axis-label">Score</text>
+  <text x="60" y="138" class="axis-label">comporta-</text>
+  <text x="60" y="151" class="axis-label">mental</text>
+
+  <!-- 5 columns of score (header row at y=120, content area below).
+       Column widths: each ~150 px, starting at x=170, headers at x=245, 395, 545, 695, 845 -->
+  <text x="245" y="135" class="header-text">91–100</text>
+  <text x="395" y="135" class="header-text">71–90</text>
+  <text x="545" y="135" class="header-text">31–70</text>
+  <text x="695" y="135" class="header-text">11–30</text>
+  <text x="845" y="135" class="header-text">0–10</text>
+
+  <!-- Row "Dias de atraso" labels at x=160, rows 0-60 step 5 -->
+  <!-- 13 rows starting at y=170, spacing 28 => last at y=170+12*28=506 -->
+  <g class="row-label">
+    <text x="160" y="174">0</text>
+    <text x="160" y="202">5</text>
+    <text x="160" y="230">10</text>
+    <text x="160" y="258">15</text>
+    <text x="160" y="286">20</text>
+    <text x="160" y="314">25</text>
+    <text x="160" y="342">30</text>
+    <text x="160" y="370">35</text>
+    <text x="160" y="398">40</text>
+    <text x="160" y="426">45</text>
+    <text x="160" y="454">50</text>
+    <text x="160" y="482">55</text>
+    <text x="160" y="510">60</text>
+  </g>
+
+  <!-- "Dias de atraso" axis label vertical -->
+  <text transform="rotate(-90 100 340)" x="100" y="340" text-anchor="middle" class="axis-label">Dias de atraso</text>
+
+  <!-- Grid: column lines at x = 170, 320, 470, 620, 770, 920 -->
+  <g class="grid-line">
+    <line x1="170" y1="150" x2="170" y2="525"/>
+    <line x1="320" y1="150" x2="320" y2="525"/>
+    <line x1="470" y1="150" x2="470" y2="525"/>
+    <line x1="620" y1="150" x2="620" y2="525"/>
+    <line x1="770" y1="150" x2="770" y2="525"/>
+    <line x1="920" y1="150" x2="920" y2="525"/>
+  </g>
+
+  <!-- Row lines -->
+  <g class="grid-line">
+    <line x1="170" y1="150" x2="920" y2="150"/>
+    <line x1="170" y1="525" x2="920" y2="525"/>
+  </g>
+
+  <!-- Cell entries (matrix, action triggered at certain delay per column) -->
+  <!-- Higher score: action only after long delay; lower score: action much earlier -->
+  <!-- 91-100: Carta at 50 days -->
+  <text x="245" y="454" class="cell-text">Carta</text>
+  <!-- 71-90: Carta at 35; Primeiro telefonema at 50 -->
+  <text x="395" y="370" class="cell-text">Carta</text>
+  <text x="395" y="430" class="cell-text">Primeiro</text>
+  <text x="395" y="444" class="cell-text">telefonema</text>
+  <!-- 31-70: Carta at 20; Primeiro telefonema at 30 -->
+  <text x="545" y="286" class="cell-text">Carta</text>
+  <text x="545" y="335" class="cell-text">Primeiro</text>
+  <text x="545" y="349" class="cell-text">telefonema</text>
+  <!-- 11-30: Carta at 10; Primeiro telefonema at 15 -->
+  <text x="695" y="230" class="cell-text">Carta</text>
+  <text x="695" y="251" class="cell-text">Primeiro</text>
+  <text x="695" y="265" class="cell-text">telefonema</text>
+  <!-- 0-10: Primeiro telefonema at 5 -->
+  <text x="845" y="195" class="cell-text">Primeiro</text>
+  <text x="845" y="209" class="cell-text">telefonema</text>
+
+  <!-- Right margin: "Mensagem" label aligned at row 0 (statement message — no action level) -->
+  <line x1="920" y1="174" x2="945" y2="174" class="arrow-axis"/>
+  <text x="950" y="178" class="cell-text" text-anchor="start">Mensagem</text>
+
+  <!-- Bottom risk axis: Baixo (left) → Alto (right) -->
+  <line x1="170" y1="555" x2="920" y2="555" class="arrow-axis" marker-end="url(#ah)"/>
+  <text x="175" y="548" class="endpoint-label">Baixo</text>
+  <text x="545" y="548" text-anchor="middle" class="axis-label">Risco</text>
+  <text x="915" y="548" text-anchor="end" class="endpoint-label">Alto</text>
+</svg>

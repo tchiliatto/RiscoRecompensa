@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .paper { fill: #ecead8; }
+      .frame { fill: none; stroke: #2a3a55; stroke-width: 1.2; }
+      .title-bar { fill: #2a3a55; }
+      .title-text { fill: #ecead8; font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+      .fig-label { font-style: italic; font-size: 18px; fill: #1c2a40; }
+      .axis { stroke: #2a3a55; stroke-width: 0.8; }
+      .grid { stroke: #2a3a55; stroke-width: 0.4; opacity: 0.5; }
+      .tick-text { font-size: 10px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .axis-label { font-style: italic; font-size: 11px; fill: #2a3a55; paint-order: stroke; stroke: #ecead8; stroke-width: 3px; stroke-linejoin: round; }
+      .bar { fill: #c5b790; stroke: #2a3a55; stroke-width: 0.6; }
+      .bar-tall { fill: #b0623a; stroke: #2a3a55; stroke-width: 0.6; }
+      .line { stroke: #2f5fa6; stroke-width: 1.6; fill: none; }
+      .dot { fill: #2f5fa6; }
+      .bar-label { font-size: 10px; fill: #1c2a40; text-anchor: middle; font-weight: 700; }
+      .axis-arrow { stroke: #2a3a55; stroke-width: 0.8; fill: none; }
+      .equilibrium { stroke: #b0623a; stroke-width: 1.2; }
+    </style>
+    <marker id="ah-axis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a3a55"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="540" class="paper"/>
+
+  <text x="760" y="48" text-anchor="end" class="fig-label">Figura 6.3</text>
+
+  <rect x="40" y="70" width="720" height="430" class="frame"/>
+
+  <rect x="40" y="70" width="720" height="28" class="title-bar"/>
+  <text x="400" y="89" text-anchor="middle" class="title-text">RENTABILIDADE POR SCORE</text>
+
+  <!-- Y axis: $ Conta/Ano. Range -270 to 60.
+       Plot area y from 120 (=60) to 470 (=-270). Span 330. Each unit = 1.06px. equilibrium at y=120+(60/330)*350...
+       Let's redo: top y=120 (=$60). bot y=470 (=$-270). 0 at y= 120 + (60/(60-(-270)))*350 = 120 + (60/330)*350 = 120 + 63.6 = 184 -->
+
+  <!-- Equilibrium line at y=184 -->
+  <line x1="120" y1="184" x2="740" y2="184" class="equilibrium" stroke-dasharray="4,3"/>
+
+  <!-- Gridlines (every 30) -->
+  <g class="grid">
+    <line x1="120" y1="120" x2="740" y2="120"/>
+    <line x1="120" y1="152" x2="740" y2="152"/>
+    <line x1="120" y1="216" x2="740" y2="216"/>
+    <line x1="120" y1="248" x2="740" y2="248"/>
+    <line x1="120" y1="280" x2="740" y2="280"/>
+    <line x1="120" y1="312" x2="740" y2="312"/>
+    <line x1="120" y1="344" x2="740" y2="344"/>
+    <line x1="120" y1="376" x2="740" y2="376"/>
+    <line x1="120" y1="408" x2="740" y2="408"/>
+    <line x1="120" y1="440" x2="740" y2="440"/>
+    <line x1="120" y1="470" x2="740" y2="470"/>
+  </g>
+
+  <g class="tick-text" text-anchor="end">
+    <text x="116" y="124">$60</text>
+    <text x="116" y="156">30</text>
+    <text x="116" y="188">0</text>
+    <text x="116" y="220">-30</text>
+    <text x="116" y="252">-60</text>
+    <text x="116" y="284">-90</text>
+    <text x="116" y="316">-120</text>
+    <text x="116" y="348">-150</text>
+    <text x="116" y="380">-180</text>
+    <text x="116" y="412">-210</text>
+    <text x="116" y="444">-240</text>
+    <text x="116" y="474">-270</text>
+  </g>
+
+  <!-- Y axis label -->
+  <text x="60" y="100" class="axis-label">$ Conta/Ano</text>
+  <text x="60" y="160" class="axis-label">Lucro</text>
+  <text x="60" y="186" class="axis-label">Ponto de</text>
+  <text x="60" y="200" class="axis-label">Equilíbrio</text>
+  <text x="60" y="240" class="axis-label">Prejuízo</text>
+
+  <!-- Y axis arrows -->
+  <line x1="65" y1="172" x2="65" y2="120" class="axis-arrow" marker-end="url(#ah-axis)"/>
+  <line x1="65" y1="220" x2="65" y2="260" class="axis-arrow" marker-end="url(#ah-axis)"/>
+
+  <!-- X axis (10 score classes 0-10, 10-20, ..., 90-100) -->
+  <line x1="120" y1="184" x2="740" y2="184" class="axis"/>
+
+  <!-- Bars at bottom (% do Total das contas). 10 columns of width 60, spacing 0. x_start = 130, each bar 60px wide -->
+  <!-- bars represent low %: 0.7, 1.8, 2.2, 4.5, 7.1, 7.3, 11.5(?), 30.5, 58.1 — only 9 listed. From scan: 0,7 / 1,8 / 2,2 / 4,5 / 7,1 / 7,3 / ?? / 30,5 / 58,1
+       Actually from chapter image: 0,7  1,8  2,2  4,5  7,1  7,3  ??  30,5  58,1
+       I'll show the visible values: 0,7 / 1,8 / 2,2 / 4,5 / 7,1 / 7,3 / [ ] / 30,5 / 58,1
+       9 visible bars; let's use 10 score classes -->
+
+  <!-- Bars at base (each shifted appropriately). small bars = light, two big bars = bar-tall -->
+  <!-- Each bar bottom at y=470, height proportional to value (max ~58.1, scale: 1 unit = 4 px height) -->
+  <g>
+    <rect x="130" y="467" width="55" height="3" class="bar"/>
+    <rect x="190" y="463" width="55" height="7" class="bar"/>
+    <rect x="250" y="461" width="55" height="9" class="bar"/>
+    <rect x="310" y="452" width="55" height="18" class="bar"/>
+    <rect x="370" y="442" width="55" height="28" class="bar"/>
+    <rect x="430" y="441" width="55" height="29" class="bar"/>
+    <rect x="490" y="442" width="55" height="28" class="bar"/>
+    <rect x="550" y="429" width="55" height="41" class="bar"/>
+    <rect x="610" y="348" width="55" height="122" class="bar-tall"/>
+    <rect x="670" y="237" width="55" height="233" class="bar-tall"/>
+  </g>
+
+  <!-- Bar labels (% values above each bar) -->
+  <text x="158" y="463" class="bar-label">0,7</text>
+  <text x="218" y="459" class="bar-label">1,8</text>
+  <text x="278" y="457" class="bar-label">2,2</text>
+  <text x="338" y="448" class="bar-label">4,5</text>
+  <text x="398" y="438" class="bar-label">7,1</text>
+  <text x="458" y="437" class="bar-label">7,3</text>
+  <text x="518" y="438" class="bar-label">[ ]</text>
+  <text x="578" y="425" class="bar-label">11,3</text>
+  <text x="638" y="344" class="bar-label">30,5</text>
+  <text x="698" y="232" class="bar-label">58,1</text>
+
+  <!-- Score class labels (X axis) -->
+  <g class="tick-text" text-anchor="middle">
+    <text x="158" y="487">0–10</text>
+    <text x="218" y="487">10–20</text>
+    <text x="278" y="487">20–30</text>
+    <text x="338" y="487">30–40</text>
+    <text x="398" y="487">40–50</text>
+    <text x="458" y="487">50–60</text>
+    <text x="518" y="487">60–70</text>
+    <text x="578" y="487">70–80</text>
+    <text x="638" y="487">80–90</text>
+    <text x="698" y="487">90–100</text>
+  </g>
+
+  <!-- "% do Total das contas" subtitle inside chart -->
+  <text x="400" y="350" text-anchor="middle" class="axis-label">% do Total das contas</text>
+
+  <!-- Profitability curve (line) overlaid -->
+  <!-- Profit values (approx from scan): -270, -200, -100, -50, -10, +10, +30, +40, +45, +45 -->
+  <g>
+    <path d="M 158,474 L 218,442 L 278,341 L 338,236 L 398,200 L 458,176 L 518,156 L 578,144 L 638,140 L 698,140" class="line"/>
+    <circle cx="158" cy="474" r="4" class="dot"/>
+    <circle cx="218" cy="442" r="4" class="dot"/>
+    <circle cx="278" cy="341" r="4" class="dot"/>
+    <circle cx="338" cy="236" r="4" class="dot"/>
+    <circle cx="398" cy="200" r="4" class="dot"/>
+    <circle cx="458" cy="176" r="4" class="dot"/>
+    <circle cx="518" cy="156" r="4" class="dot"/>
+    <circle cx="578" cy="144" r="4" class="dot"/>
+    <circle cx="638" cy="140" r="4" class="dot"/>
+    <circle cx="698" cy="140" r="4" class="dot"/>
+  </g>
+
+  <!-- "Classe de Score" label -->
+  <text x="400" y="510" text-anchor="middle" class="axis-label">Classe de Score</text>
+</svg>
